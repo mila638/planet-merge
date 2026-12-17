@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Planet Merge</title>
+<meta name="description" content="Drop planets, merge twins, and don't touch the line. A 3D merge game.">
+<style>
+:root{
+--ink:#07121b; --ink-2:#0d2230; --chalk:#ece6d6; --amber:#ffb347; --amber-dim:rgba(255,179,71,.38); --alarm:#ff5a3c;
+--display:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;   
+--mono:ui-monospace,Menlo,Consolas,"Roboto Mono",monospace;
+color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--ink);color:var(--chalk);font-family:var(--display);overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+#wrap{position:absolute;left:50%;top:50%;width:420px;height:760px;transform-origin:center center;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px var(--amber-dim),0 30px 80px rgba(0,0,0,.6)}
+canvas{position:absolute;left:0;top:0;width:420px;height:760px;display:block}
+#ov{touch-action:none}
+html,body{-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;overscroll-behavior:none}
+.scrim .card,#end .card{max-height:calc(100% - 8px);overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y}
+.scrim .card *,#end .card *{touch-action:pan-y}
+button,a{touch-action:manipulation}
+#hud{position:absolute;inset:0;pointer-events:none}
+.lbl{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);opacity:.85}
+#scoreRow{position:absolute;left:16px;top:10px;display:flex;gap:12px}
+#scoreRow .lbl:last-child{color:var(--chalk);opacity:.55}
+#score{position:absolute;left:14px;top:22px;font-weight:800;font-size:42px;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;font-optical-sizing:auto}
+#comboBar{position:absolute;left:16px;top:70px;width:150px;height:3px;background:rgba(236,230,214,.12);border-radius:2px;overflow:hidden}
+#comboFill{height:100%;width:0;background:var(--amber)}
+#comboTxt{position:absolute;left:174px;top:64px;font-family:var(--mono);font-size:11px;color:var(--amber);letter-spacing:.08em}
+#topname{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:280px;position:absolute;left:16px;top:98px;font-family:var(--mono);font-size:9px;letter-spacing:.12em;color:var(--amber);opacity:.9;text-transform:uppercase}
+#charge{white-space:nowrap;position:absolute;right:16px;top:98px;font-family:var(--mono);font-size:9px;letter-spacing:.12em;color:var(--chalk);opacity:.5;text-transform:uppercase}
+#era{position:absolute;right:16px;top:62px;text-align:right}
+#nextLbl{position:absolute;right:16px;top:8px;text-align:right}
+.tiny{position:absolute;right:76px;top:14px;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--chalk);opacity:.6;background:none;border:0;border-bottom:1px solid rgba(236,230,214,.3);padding:0 0 1px;cursor:pointer;pointer-events:auto}
+.tiny:hover{opacity:1;border-color:var(--amber)}
+#btnBuzz{right:146px}
+#dock{position:absolute;left:14px;right:14px;bottom:10px;display:flex;gap:9px;pointer-events:none}
+.pw{pointer-events:auto;flex:1;position:relative;display:flex;align-items:center;gap:9px;padding:8px 10px;height:48px;border-radius:14px;border:1px solid var(--amber-dim);background:rgba(8,22,32,.82);color:var(--chalk);font-family:var(--display);cursor:pointer;text-align:left;transition:transform .12s,background .15s}
+.pw:active{transform:scale(.96)}
+.pw svg{width:22px;height:22px;flex:none;stroke:var(--amber);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.pw b{display:block;font-weight:800;font-size:13px;line-height:1.1}
+.pw small{display:block;font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-transform:uppercase;opacity:.6}
+.pw .cnt{position:absolute;right:8px;top:6px;font-family:var(--mono);font-size:11px;color:var(--amber)}
+.pw[data-armed="1"]{background:var(--amber);color:var(--ink);border-color:var(--amber)}
+.pw[data-armed="1"] svg{stroke:var(--ink)} .pw[data-armed="1"] .cnt{color:var(--ink)}
+.pw[data-empty="1"] .cnt{opacity:0}
+.pw[data-empty="1"] small{color:var(--amber);opacity:1}
+#tip{position:absolute;bottom:68px;left:210px;width:max-content;max-width:210px;padding:7px 10px;border-radius:10px;background:var(--amber);color:var(--ink);font-family:var(--mono);font-size:10px;letter-spacing:.03em;line-height:1.35;text-align:center;opacity:0;transform:translate(-50%,6px);pointer-events:none;transition:opacity .25s,transform .25s}
+#tip.show{opacity:1;transform:translate(-50%,0)}
+#tip::after{content:"";position:absolute;left:50%;bottom:-5px;margin-left:-5px;border:5px solid transparent;border-top-color:var(--amber);border-bottom:0}
+.pw[data-nudge="1"]{border-color:var(--amber);animation:nudge 1.1s ease-in-out infinite}
+@keyframes nudge{0%,100%{box-shadow:0 0 0 0 rgba(255,179,71,.55)}50%{box-shadow:0 0 0 7px rgba(255,179,71,0)}}
+#end .note{margin:8px 0 0;min-height:16px;font-family:var(--mono);font-size:11px;line-height:1.5;color:var(--amber)}
+#toast{position:absolute;left:0;right:0;top:214px;text-align:center;font-weight:800;font-size:22px;letter-spacing:-.01em;color:var(--amber);opacity:0;pointer-events:none;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+#toast.show{animation:toast 1.7s ease-out}
+@keyframes toast{0%{opacity:0;transform:translateY(10px)}12%{opacity:1;transform:none}75%{opacity:1}100%{opacity:0;transform:translateY(-12px)}}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+#flash.go{animation:flash 1.2s ease-out}
+@keyframes flash{0%{opacity:.6}100%{opacity:0}}
+#wrap.rush{box-shadow:0 0 0 2px var(--amber),0 0 40px rgba(255,179,71,.55),0 30px 80px rgba(0,0,0,.6)}
+#wrap.rush #comboTxt{font-weight:500;color:#fff;text-shadow:0 0 8px var(--amber)}
+.scrim{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(4,10,16,.82);z-index:9;padding:12px}
+.scrim .card{width:min(340px,92vw);max-height:94vh;overflow-y:auto;background:var(--ink-2);border:1px solid var(--amber-dim);border-radius:18px;padding:20px}
+.scrim h1{margin:6px 0 2px;font-size:30px;font-weight:800;letter-spacing:-.02em}
+.scrim button{display:block;width:100%;margin-top:10px;padding:13px;border-radius:12px;border:1px solid var(--amber-dim);background:transparent;color:var(--chalk);font-family:var(--display);font-weight:800;font-size:15px;cursor:pointer;text-align:center}
+.scrim button.primary{background:var(--amber);color:var(--ink);border-color:var(--amber);font-size:18px;padding:15px}
+.scrim button small{display:block;margin-top:3px;font-family:var(--mono);font-weight:400;font-size:10px;letter-spacing:.04em;opacity:.75}
+.scrim button:active{transform:scale(.98)}
+.row2{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--mono);font-size:12px;margin-top:6px}
+.row2 b{font-family:var(--display);font-size:18px;color:var(--amber)}
+.gift{margin:8px 0 0;min-height:0;font-family:var(--mono);font-size:11px;color:#9fe8a8}
+.gift:empty{display:none}
+ul.ms{list-style:none;margin:12px 0 0;padding:0;font-family:var(--mono);font-size:11px}
+ul.ms li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid rgba(236,230,214,.1)}
+ul.ms li em{font-style:normal;color:var(--amber);white-space:nowrap}
+ul.ms li.done{color:#9fe8a8} ul.ms li.done em{color:#9fe8a8}
+.boost{display:flex;gap:8px;align-items:center;margin-top:12px;font-family:var(--mono);font-size:11px;opacity:.85}
+.boost input{width:18px;height:18px;accent-color:var(--amber)}
+.skin{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid rgba(236,230,214,.1)}
+.skin .sw{display:flex;gap:3px}
+.skin .sw i{display:block;width:16px;height:16px;border-radius:50%}
+.skin b{flex:1;font-size:14px}
+.skin button{width:auto;margin:0;padding:8px 12px;font-size:12px;min-width:84px}
+.skin button.buy{background:var(--amber);color:var(--ink);border-color:var(--amber)}
+.skin button.locked{opacity:.55}
+.skin button:disabled{opacity:.5;cursor:default}
+#hint{position:absolute;left:0;right:0;top:340px;text-align:center;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--chalk);opacity:.7;pointer-events:none;transition:opacity .6s}
+#end{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(4,10,16,.82);z-index:9}
+#end .card{max-height:94vh;overflow-y:auto;width:min(320px,88vw);background:var(--ink-2);border:1px solid var(--amber-dim);border-radius:18px;padding:24px}
+#end h1{margin:6px 0 2px;font-size:30px;font-weight:800;letter-spacing:-.02em}
+#end dl{margin:16px 0 8px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-family:var(--mono);font-size:12px}
+#end dt{opacity:.55;text-transform:uppercase;letter-spacing:.1em;font-size:10px;align-self:center}
+#end dd{margin:0;text-align:right;color:var(--chalk);font-variant-numeric:tabular-nums}
+#end button{width:100%;margin-top:10px;padding:13px;border-radius:12px;border:1px solid var(--amber-dim);background:transparent;color:var(--chalk);font-family:var(--display);font-weight:800;font-size:15px;cursor:pointer}
+#end button.primary{background:var(--amber);color:var(--ink);border-color:var(--amber)}
+button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+#support{position:fixed;left:0;right:0;top:0;height:34px;display:flex;align-items:center;justify-content:center;gap:8px;z-index:4;font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:var(--chalk);text-decoration:none;background:linear-gradient(90deg,rgba(255,179,71,.08),rgba(255,179,71,.2),rgba(255,179,71,.08));border-bottom:1px solid var(--amber-dim)}
+#support b{color:var(--amber)}
+a.coffeeBtn{display:block;margin-top:10px;padding:12px;border-radius:12px;background:#ffdd57;color:#1a1200;text-align:center;font-weight:800;font-size:14px;text-decoration:none;font-family:var(--display)}
+#bannerSlot{display:none;position:fixed;left:0;right:0;bottom:0;height:50px;text-align:center;z-index:3}
+@media (prefers-reduced-motion:reduce){#toast.show,#flash.go,.pw[data-nudge="1"]{animation-duration:.01s;animation-iteration-count:1}}
+</style>
+</head>
+<body>
+<a id="support" class="coffee" href="https://buymeacoffee.com/maxgame" target="_blank" rel="noopener">☕ Free game, no ads. <b>Buy me a coffee</b></a>
+<div id="wrap">
+<canvas id="gl"></canvas>
+<canvas id="ov"></canvas>
+<div id="hud">
+<div id="scoreRow"><span class="lbl">Score</span><span class="lbl" id="best">Best 0</span></div>
+<div id="score">0</div>
+<div id="comboBar"><div id="comboFill"></div></div>
+<div id="comboTxt"></div>
+<div id="topname"></div>
+<div id="charge"></div>
+<button class="tiny" id="btnBuzz" type="button">Buzz on</button>
+<button class="tiny" id="btnSound" type="button">Sound on</button>
+<div id="nextLbl" class="lbl">Next</div>
+<div id="era" class="lbl">Era 0 &middot; &times;1.0</div>
+<div id="hint">Tap to drop &middot; merge twins to grow them<br>two Suns make a Black Hole</div>
+<div id="toast"></div>
+<div id="tip" role="status"></div>
+<div id="flash"></div>
+<div id="dock">
+<button class="pw" id="pwBomb" type="button" data-k="bomb">
+<svg viewBox="0 0 24 24"><circle cx="11" cy="14" r="6.5"/><path d="M15.5 9.5 18 7M18 3.5v2M20.5 5.5h-2"/></svg>
+<span><b>Bomb</b><small>Clear patch</small></span><span class="cnt">3</span>
+</button>
+<button class="pw" id="pwUpgrade" type="button" data-k="upgrade">
+<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 13l4-4 4 4M8 17l4-4 4 4"/></svg>
+<span><b>Upgrade</b><small>Next tier</small></span><span class="cnt">3</span>
+</button>
+<button class="pw" id="pwShake" type="button" data-k="shake">
+<svg viewBox="0 0 24 24"><path d="M3 8q3-3 6 0t6 0 6 0M3 13q3-3 6 0t6 0 6 0M3 18q3-3 6 0t6 0 6 0"/></svg>
+<span><b>Shake</b><small>Settle pile</small></span><span class="cnt">3</span>
+</button>
+</div>
+</div>
+</div>
+<div id="bannerSlot"></div>
+<div id="menu" class="scrim"><div class="card">
+<div class="lbl">Drop &middot; merge &middot; make a Black Hole</div>
+<h1>Planet Merge</h1>
+<div class="row2"><span>Stardust</span><b id="mDust">0</b></div>
+<div class="row2"><span>Best score</span><span id="mBest">0</span></div>
+<p class="gift" id="mGift"></p>
+<button class="primary" id="mPlay" type="button">&#9654; Play</button>
+<button id="mDaily" type="button"><b>Daily challenge</b><small></small></button>
+<button id="mSkins" type="button">Planet skins</button>
+<label class="boost"><input type="checkbox" id="mBoost"><span id="mBoostLbl"></span></label>
+<div class="lbl" style="margin-top:14px">Missions</div>
+<ul class="ms" id="mMissions"></ul>
+<a class="coffee coffeeBtn" href="https://buymeacoffee.com/maxgame" target="_blank" rel="noopener">☕ Enjoying it? Buy me a coffee</a>
+</div></div>
+<div id="shop" class="scrim"><div class="card">
+<div class="lbl">Spend Stardust</div>
+<h1>Planet skins</h1>
+<div class="row2"><span>You have</span><b id="sDust">0</b></div>
+<div id="sList" style="margin-top:10px"></div>
+<button id="sBack" type="button">Back</button>
+</div></div>
+<div id="end"><div class="card">
+<div class="lbl">Game over</div>
+<h1 id="eTitle">Orbit breached</h1>
+<dl>
+<dt>Score</dt><dd id="eScore"></dd>
+<dt id="eBestLbl">Best</dt><dd id="eBest"></dd>
+<dt>Highest world</dt><dd id="eTier"></dd>
+<dt>Era reached</dt><dd id="eEra"></dd>
+<dt>Stardust</dt><dd id="eDust" style="color:var(--amber)"></dd>
+</dl>
+<p class="note" id="eNote"></p>
+<ul class="ms" id="eMissions"></ul>
+<button class="primary" id="btnCont" type="button">&#9654; Continue (free, once per run)</button>
+<button id="btnAgain" type="button">Play again</button>
+<button id="btn2x" type="button">&#9654; Watch ad: double Stardust</button>
+<a class="coffee coffeeBtn" href="https://buymeacoffee.com/maxgame" target="_blank" rel="noopener">☕ Support the game: buy me a coffee</a>
+<button id="btnMenu" type="button">Menu</button>
+</div></div>
+<script src="g-fc1d457866.js"></script>
+</body>
+</html>
