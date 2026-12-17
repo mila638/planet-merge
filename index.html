@@ -3,8 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>Planet Merge</title>
-<meta name="description" content="Drop planets, merge twins, and don't touch the line. A 3D merge game.">
+<title>Planet Merge: Free Space Merge Puzzle Game Online</title>
+<meta name="description" content="Drop planets, merge matching twins into bigger worlds and make a black hole. Free planet merge puzzle game in your browser: no ads, no sign-up, works on phone and PC.">
+<link rel="canonical" href="https://myplaygame.space/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#07121b">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Planet Merge">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Planet Merge">
+<meta property="og:title" content="Planet Merge: Free Space Merge Puzzle Game">
+<meta property="og:description" content="Drop planets, merge twins and make a black hole. Free to play in your browser, no ads, no sign-up.">
+<meta property="og:url" content="https://myplaygame.space/">
+<meta property="og:image" content="https://myplaygame.space/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Planet Merge: glowing planets stacked in a glass column">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Planet Merge: Free Space Merge Puzzle Game">
+<meta name="twitter:description" content="Drop planets, merge twins and make a black hole. Free, no ads, no sign-up.">
+<meta name="twitter:image" content="https://myplaygame.space/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"Planet Merge","url":"https://myplaygame.space/","image":"https://myplaygame.space/og-image.png","description":"A free drop-and-merge puzzle game. Drop planets into a glass column, merge matching twins into bigger worlds, and turn two suns into a black hole. Daily challenge, missions and planet skins.","genre":["Puzzle","Casual","Merge game"],"gamePlatform":["Web browser","Mobile web"],"applicationCategory":"Game","operatingSystem":"Any","playMode":"SinglePlayer","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
 <style>
 :root{
 --ink:#07121b; --ink-2:#0d2230; --chalk:#ece6d6; --amber:#ffb347; --amber-dim:rgba(255,179,71,.38); --alarm:#ff5a3c;
@@ -98,6 +124,11 @@ ul.ms li.done{color:#9fe8a8} ul.ms li.done em{color:#9fe8a8}
 button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 #support{position:fixed;left:0;right:0;top:0;height:34px;display:flex;align-items:center;justify-content:center;gap:8px;z-index:4;font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:var(--chalk);text-decoration:none;background:linear-gradient(90deg,rgba(255,179,71,.08),rgba(255,179,71,.2),rgba(255,179,71,.08));border-bottom:1px solid var(--amber-dim)}
 #support b{color:var(--amber)}
+details.about{margin-top:14px;border-top:1px solid var(--amber-dim);padding-top:10px;font-size:13px;line-height:1.5;color:var(--chalk);opacity:.9}
+details.about summary{cursor:pointer;color:var(--amber);font-weight:700;font-size:13px;padding:4px 0}
+details.about h2{font-size:14px;margin:10px 0 4px;color:var(--chalk)}
+details.about p{margin:6px 0}
+details.about ul{margin:6px 0;padding-left:18px}
 a.coffeeBtn{display:block;margin-top:10px;padding:12px;border-radius:12px;background:#ffdd57;color:#1a1200;text-align:center;font-weight:800;font-size:14px;text-decoration:none;font-family:var(--display)}
 #bannerSlot{display:none;position:fixed;left:0;right:0;bottom:0;height:50px;text-align:center;z-index:3}
 @media (prefers-reduced-motion:reduce){#toast.show,#flash.go,.pw[data-nudge="1"]{animation-duration:.01s;animation-iteration-count:1}}
@@ -153,6 +184,20 @@ a.coffeeBtn{display:block;margin-top:10px;padding:12px;border-radius:12px;backgr
 <div class="lbl" style="margin-top:14px">Missions</div>
 <ul class="ms" id="mMissions"></ul>
 <a class="coffee coffeeBtn" href="https://buymeacoffee.com/maxgame" target="_blank" rel="noopener">☕ Enjoying it? Buy me a coffee</a>
+<details class="about">
+<summary>How to play Planet Merge</summary>
+<h2>A free space merge puzzle game</h2>
+<p>Tap or click to drop a planet into the glass column. When two matching planets touch, they merge into a bigger world: dust becomes a moon, moons become planets, and planets grow into gas giants and stars. Merge two suns to make a black hole and start a new era with a higher score multiplier.</p>
+<p>Keep the stack below the red line. If planets stay above it, the orbit breaks and the game is over.</p>
+<h2>Tips</h2>
+<ul>
+<li>Keep small planets on one side and big ones on the other.</li>
+<li>Chain merges quickly to build a combo. A big combo starts Supernova Rush with double points.</li>
+<li>Use power-ups when the stack gets close to the line. You earn a new one every 20 merges.</li>
+<li>Play the daily challenge for a new twist every day and extra Stardust.</li>
+</ul>
+<p>Planet Merge runs in your browser on phones, tablets and computers. There's nothing to download, no ads and no sign-up. Your progress is saved on your own device.</p>
+</details>
 </div></div>
 <div id="shop" class="scrim"><div class="card">
 <div class="lbl">Spend Stardust</div>
@@ -179,6 +224,6 @@ a.coffeeBtn{display:block;margin-top:10px;padding:12px;border-radius:12px;backgr
 <a class="coffee coffeeBtn" href="https://buymeacoffee.com/maxgame" target="_blank" rel="noopener">☕ Support the game: buy me a coffee</a>
 <button id="btnMenu" type="button">Menu</button>
 </div></div>
-<script src="g-35216493bd.js"></script>
+<script src="g-6f4a50f531.js"></script>
 </body>
 </html>
