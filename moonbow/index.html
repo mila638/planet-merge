@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Moonbow: Free Archery Duel Game Online</title>
+<meta name="description" content="A night archery duel on floating islands. Drag back to aim, go for the head, shoot fruit to heal and beat 11 archers and the Warlord. Free in your browser, no sign-up.">
+<link rel="canonical" href="https://myplaygame.space/moonbow/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#080b22">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="My Play Game">
+<meta property="og:title" content="Moonbow: Free Archery Duel Game">
+<meta property="og:description" content="Drag back, release, aim for the head. A night archery duel on floating islands, free in your browser.">
+<meta property="og:url" content="https://myplaygame.space/moonbow/">
+<meta property="og:image" content="https://myplaygame.space/moonbow/og-moonbow.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Moonbow: a glowing stick archer on a floating island under the moon">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Moonbow: Free Archery Duel Game">
+<meta name="twitter:description" content="A night archery duel on floating islands. Free, no sign-up.">
+<meta name="twitter:image" content="https://myplaygame.space/moonbow/og-moonbow.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"Moonbow","url":"https://myplaygame.space/moonbow/","image":"https://myplaygame.space/moonbow/og-moonbow.png","description":"A free night archery duel on floating islands. Drag back and release to shoot, aim for the head, knock enemies off their islands and shoot fruit to heal. Eleven enemies per round, from a plain archer to the Warlord boss.","genre":["Action","Archery","Casual"],"gamePlatform":["Web browser","Mobile web"],"applicationCategory":"Game","operatingSystem":"Any","playMode":"SinglePlayer","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script defer data-site="nt_bJYzwcMe9An7" data-outbound data-files src="https://in.nordtally.com/s.js"></script>
+<script defer data-forms data-404 src="https://in.nordtally.com/s.auto.js"></script>
+<script async data-ad-frequency-hint="90s" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1575402254567333"
+crossorigin="anonymous"></script>
+<script>window.adsbygoogle=window.adsbygoogle||[];var adBreak=adConfig=function(o){adsbygoogle.push(o);};</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Mono:wght@400;500&display=swap">
+<style>
+:root{
+--night:#080b22; --deep:#10163f; --moon:#f1ecff; --teal:#37e6c8; --coral:#ff6b6b; --gold:#ffd166;
+--line:rgba(241,236,255,.22);
+--display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+--mono:"DM Mono",ui-monospace,Consolas,monospace;
+color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--night);color:var(--moon);font-family:var(--display);overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+#wrap{position:absolute;left:50%;top:50%;width:960px;height:540px;transform-origin:center center;overflow:hidden;border-radius:14px;box-shadow:0 0 0 1px var(--line),0 30px 80px rgba(0,0,0,.55)}
+canvas{position:absolute;left:0;top:0;width:960px;height:540px;display:block}
+#ov{touch-action:none}
+#hud{position:absolute;inset:0;pointer-events:none}
+.lbl{font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;opacity:.6}
+#hudL{position:absolute;left:24px;top:18px}
+#score{font-weight:800;font-size:30px;line-height:1.05;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+#hudC{position:absolute;left:0;right:0;top:16px;text-align:center}
+#prog{font-family:var(--mono);font-size:20px;letter-spacing:.12em;font-variant-numeric:tabular-nums}
+#hudR{position:absolute;right:22px;top:18px;display:flex;gap:16px}
+.tiny{pointer-events:auto;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--moon);opacity:.6;background:none;border:0;border-bottom:1px solid var(--line);padding:0 0 1px;cursor:pointer;text-decoration:none}
+.tiny:hover{opacity:1;border-color:var(--teal)}
+#toast{position:absolute;left:0;right:0;top:92px;text-align:center;font-weight:800;font-size:30px;letter-spacing:-.01em;opacity:0;pointer-events:none;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+#toast small{display:block;margin-top:4px;font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;opacity:.75;color:var(--moon)}
+#toast.show{animation:toast 1.5s ease-out}
+@keyframes toast{0%{opacity:0;transform:translateY(8px)}15%{opacity:1;transform:none}75%{opacity:1}100%{opacity:0;transform:translateY(-10px)}}
+#hint{position:absolute;left:0;right:0;bottom:30px;text-align:center;font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.7;pointer-events:none;transition:opacity .6s}
+#end{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(4,6,20,.8);z-index:9}
+#end .card{width:min(330px,88vw);background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:24px}
+#end h1{margin:6px 0 2px;font-size:30px;font-weight:800;letter-spacing:-.02em}
+#end dl{margin:16px 0 8px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-family:var(--mono);font-size:12px}
+#end dt{opacity:.55;text-transform:uppercase;letter-spacing:.1em;font-size:10px;align-self:center}
+#end dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+#end .note{margin:8px 0 0;min-height:16px;font-family:var(--mono);font-size:11px;line-height:1.5;color:var(--teal)}
+#end button,#end a.btn{display:block;width:100%;margin-top:10px;padding:13px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--moon);font-family:var(--display);font-weight:800;font-size:15px;text-align:center;text-decoration:none;cursor:pointer}
+#end button.primary{background:var(--teal);color:var(--night);border-color:var(--teal)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){#toast.show{animation-duration:.01s}}
+</style>
+</head>
+<body>
+<div id="wrap">
+<canvas id="gl"></canvas>
+<canvas id="ov"></canvas>
+<div id="hud">
+<div id="hudL"><div class="lbl">Score</div><div id="score">0</div></div>
+<div id="hudC"><div id="prog">0 / 11</div><div class="lbl" id="round">Round 1</div></div>
+<div id="hudR"><a class="tiny" href="/">All games</a><button class="tiny" id="btnSound" type="button">Sound on</button></div>
+<div id="toast"></div>
+<div id="hint">Drag back &amp; release to shoot &middot; aim for the head</div>
+</div>
+</div>
+<div id="end"><div class="card">
+<div class="lbl">Run over</div>
+<h1 id="endTitle">Down, not out</h1>
+<dl>
+<dt>Score</dt><dd id="eScore"></dd>
+<dt>Best</dt><dd id="eBest"></dd>
+<dt>Defeated</dt><dd id="eKills"></dd>
+<dt>Round</dt><dd id="eRound"></dd>
+</dl>
+<p class="note" id="eNote"></p>
+<button class="primary" id="btnCont" type="button">&#9654; Watch ad to continue</button>
+<button id="btnAgain" type="button">Play again</button>
+<a class="btn" href="/">All games</a>
+</div></div>
+<script>try{localStorage.setItem('mpg_last','moonbow')}catch(e){}</script>
+<script src="g-a65dceba5e.js"></script>
+</body>
+</html>

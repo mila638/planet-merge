@@ -2,235 +2,157 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>Planet Merge: Free Space Merge Puzzle Game Online</title>
-<meta name="description" content="Drop planets, merge matching twins into bigger worlds and make a black hole. Free planet merge puzzle game in your browser: no sign-up, works on phone and PC.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Play Game: Free Browser Games, No Download</title>
+<meta name="description" content="Free games you play in your browser on phone or PC. Planet Merge, a space merge puzzle, and Moonbow, a night archery duel. No download, no sign-up.">
 <link rel="canonical" href="https://myplaygame.space/">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#07121b">
-<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
-<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="manifest" href="site.webmanifest">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Planet Merge">
+<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f5f2" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Planet Merge">
-<meta property="og:title" content="Planet Merge: Free Space Merge Puzzle Game">
-<meta property="og:description" content="Drop planets, merge twins and make a black hole. Free to play in your browser, no sign-up.">
+<meta property="og:site_name" content="My Play Game">
+<meta property="og:title" content="My Play Game: Free Browser Games">
+<meta property="og:description" content="Planet Merge and Moonbow. Free in your browser, no download, no sign-up.">
 <meta property="og:url" content="https://myplaygame.space/">
-<meta property="og:image" content="https://myplaygame.space/og-image.png">
+<meta property="og:image" content="https://myplaygame.space/og-home.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Planet Merge: glowing planets stacked in a glass column">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Planet Merge: Free Space Merge Puzzle Game">
-<meta name="twitter:description" content="Drop planets, merge twins and make a black hole. Free, no sign-up.">
-<meta name="twitter:image" content="https://myplaygame.space/og-image.png">
+<meta name="twitter:title" content="My Play Game: Free Browser Games">
+<meta name="twitter:description" content="Planet Merge and Moonbow. Free in your browser, no sign-up.">
+<meta name="twitter:image" content="https://myplaygame.space/og-home.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"VideoGame","name":"Planet Merge","url":"https://myplaygame.space/","image":"https://myplaygame.space/og-image.png","description":"A free drop-and-merge puzzle game. Drop planets into a glass column, merge matching twins into bigger worlds, and grow planets and glowing stars until two of the biggest collapse into a black hole. Daily challenge, missions and planet skins.","genre":["Puzzle","Casual","Merge game"],"gamePlatform":["Web browser","Mobile web"],"applicationCategory":"Game","operatingSystem":"Any","playMode":"SinglePlayer","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"My Play Game","url":"https://myplaygame.space/"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://myplaygame.space/planet-merge/","name":"Planet Merge"},{"@type":"ListItem","position":2,"url":"https://myplaygame.space/moonbow/","name":"Moonbow"}]}]}
 </script>
+<script>(function(){try{var t=localStorage.getItem('mpg_theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <script defer data-site="nt_bJYzwcMe9An7" data-outbound data-files src="https://in.nordtally.com/s.js"></script>
 <script defer data-forms data-404 src="https://in.nordtally.com/s.auto.js"></script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1575402254567333"
 crossorigin="anonymous"></script>
 <style>
-:root{
---ink:#07121b; --ink-2:#0d2230; --chalk:#ece6d6; --amber:#ffb347; --amber-dim:rgba(255,179,71,.38); --alarm:#ff5a3c;
---display:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;   
---mono:ui-monospace,Menlo,Consolas,"Roboto Mono",monospace;
-color-scheme:dark;
-}
+:root{--bg:#f5f5f2;--fg:#0a0a0a;--mid:#6b6b6b;--line:#d4d4cf;--card:#fff;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,Menlo,Consolas,"Roboto Mono",monospace;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0a0a;--fg:#f2f2ef;--mid:#8f8f8f;--line:#2a2a2a;--card:#121212;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a0a0a;--fg:#f2f2ef;--mid:#8f8f8f;--line:#2a2a2a;--card:#121212;color-scheme:dark}
 *{box-sizing:border-box}
-html,body{margin:0;height:100%;background:var(--ink);color:var(--chalk);font-family:var(--display);overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
-#wrap{position:absolute;left:50%;top:50%;width:420px;height:760px;transform-origin:center center;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px var(--amber-dim),0 30px 80px rgba(0,0,0,.6)}
-canvas{position:absolute;left:0;top:0;width:420px;height:760px;display:block}
-#ov{touch-action:none}
-html,body{-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;overscroll-behavior:none}
-.scrim .card,#end .card{max-height:calc(100% - 8px);overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y}
-.scrim .card *,#end .card *{touch-action:pan-y}
-button,a{touch-action:manipulation}
-#hud{position:absolute;inset:0;pointer-events:none}
-.lbl{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);opacity:.85}
-#scoreRow{position:absolute;left:16px;top:10px;display:flex;gap:12px}
-#scoreRow .lbl:last-child{color:var(--chalk);opacity:.55}
-#score{position:absolute;left:14px;top:22px;font-weight:800;font-size:42px;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;font-optical-sizing:auto}
-#comboBar{position:absolute;left:16px;top:70px;width:150px;height:3px;background:rgba(236,230,214,.12);border-radius:2px;overflow:hidden}
-#comboFill{height:100%;width:0;background:var(--amber)}
-#comboTxt{position:absolute;left:174px;top:64px;font-family:var(--mono);font-size:11px;color:var(--amber);letter-spacing:.08em}
-#topname{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:280px;position:absolute;left:16px;top:110px;font-family:var(--mono);font-size:9px;letter-spacing:.12em;color:var(--amber);opacity:.9;text-transform:uppercase}
-#charge{white-space:nowrap;position:absolute;right:16px;top:110px;font-family:var(--mono);font-size:9px;letter-spacing:.12em;color:var(--chalk);opacity:.5;text-transform:uppercase}
-#era{position:absolute;right:16px;top:62px;text-align:right}
-#nextLbl{position:absolute;right:16px;top:8px;text-align:right}
-.tiny{position:absolute;right:76px;top:14px;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--chalk);opacity:.6;background:none;border:0;border-bottom:1px solid rgba(236,230,214,.3);padding:0 0 1px;cursor:pointer;pointer-events:auto}
-.tiny:hover{opacity:1;border-color:var(--amber)}
-#btnBuzz{right:146px}
-#dock{position:absolute;left:14px;right:14px;bottom:10px;display:flex;gap:9px;pointer-events:none}
-.pw{pointer-events:auto;flex:1;position:relative;display:flex;align-items:center;gap:9px;padding:8px 10px;height:48px;border-radius:14px;border:1px solid var(--amber-dim);background:rgba(8,22,32,.82);color:var(--chalk);font-family:var(--display);cursor:pointer;text-align:left;transition:transform .12s,background .15s}
-.pw:active{transform:scale(.96)}
-.pw svg{width:22px;height:22px;flex:none;stroke:var(--amber);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.pw b{display:block;font-weight:800;font-size:13px;line-height:1.1}
-.pw small{display:block;font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-transform:uppercase;opacity:.6}
-.pw .cnt{position:absolute;right:8px;top:6px;font-family:var(--mono);font-size:11px;color:var(--amber)}
-.pw[data-armed="1"]{background:var(--amber);color:var(--ink);border-color:var(--amber)}
-.pw[data-armed="1"] svg{stroke:var(--ink)} .pw[data-armed="1"] .cnt{color:var(--ink)}
-.pw[data-empty="1"] .cnt{opacity:0}
-.pw[data-empty="1"] small{color:var(--amber);opacity:1}
-#tip{position:absolute;bottom:68px;left:210px;width:max-content;max-width:210px;padding:7px 10px;border-radius:10px;background:var(--amber);color:var(--ink);font-family:var(--mono);font-size:10px;letter-spacing:.03em;line-height:1.35;text-align:center;opacity:0;transform:translate(-50%,6px);pointer-events:none;transition:opacity .25s,transform .25s}
-#tip.show{opacity:1;transform:translate(-50%,0)}
-#tip::after{content:"";position:absolute;left:50%;bottom:-5px;margin-left:-5px;border:5px solid transparent;border-top-color:var(--amber);border-bottom:0}
-.pw[data-nudge="1"]{border-color:var(--amber);animation:nudge 1.1s ease-in-out infinite}
-@keyframes nudge{0%,100%{box-shadow:0 0 0 0 rgba(255,179,71,.55)}50%{box-shadow:0 0 0 7px rgba(255,179,71,0)}}
-#end .note{margin:8px 0 0;min-height:16px;font-family:var(--mono);font-size:11px;line-height:1.5;color:var(--amber)}
-#toast{position:absolute;left:0;right:0;top:214px;text-align:center;font-weight:800;font-size:22px;letter-spacing:-.01em;color:var(--amber);opacity:0;pointer-events:none;text-shadow:0 2px 14px rgba(0,0,0,.7)}
-#toast.show{animation:toast 1.7s ease-out}
-@keyframes toast{0%{opacity:0;transform:translateY(10px)}12%{opacity:1;transform:none}75%{opacity:1}100%{opacity:0;transform:translateY(-12px)}}
-#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
-#flash.go{animation:flash 1.2s ease-out}
-@keyframes flash{0%{opacity:.6}100%{opacity:0}}
-#wrap.rush{box-shadow:0 0 0 2px var(--amber),0 0 40px rgba(255,179,71,.55),0 30px 80px rgba(0,0,0,.6)}
-#wrap.rush #comboTxt{font-weight:500;color:#fff;text-shadow:0 0 8px var(--amber)}
-.scrim{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(4,10,16,.82);z-index:9;padding:12px}
-.scrim .card{width:min(340px,92vw);max-height:94vh;overflow-y:auto;background:var(--ink-2);border:1px solid var(--amber-dim);border-radius:18px;padding:20px}
-.scrim h1{margin:6px 0 2px;font-size:30px;font-weight:800;letter-spacing:-.02em}
-.scrim button{display:block;width:100%;margin-top:10px;padding:13px;border-radius:12px;border:1px solid var(--amber-dim);background:transparent;color:var(--chalk);font-family:var(--display);font-weight:800;font-size:15px;cursor:pointer;text-align:center}
-.scrim button.primary{background:var(--amber);color:var(--ink);border-color:var(--amber);font-size:18px;padding:15px}
-.scrim button small{display:block;margin-top:3px;font-family:var(--mono);font-weight:400;font-size:10px;letter-spacing:.04em;opacity:.75}
-.scrim button:active{transform:scale(.98)}
-.row2{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--mono);font-size:12px;margin-top:6px}
-.row2 b{font-family:var(--display);font-size:18px;color:var(--amber)}
-.gift{margin:8px 0 0;min-height:0;font-family:var(--mono);font-size:11px;color:#9fe8a8}
-.gift:empty{display:none}
-ul.ms{list-style:none;margin:12px 0 0;padding:0;font-family:var(--mono);font-size:11px}
-ul.ms li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid rgba(236,230,214,.1)}
-ul.ms li em{font-style:normal;color:var(--amber);white-space:nowrap}
-ul.ms li.done{color:#9fe8a8} ul.ms li.done em{color:#9fe8a8}
-.boost{display:flex;gap:8px;align-items:center;margin-top:12px;font-family:var(--mono);font-size:11px;opacity:.85}
-.boost input{width:18px;height:18px;accent-color:var(--amber)}
-.skin{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid rgba(236,230,214,.1)}
-.skin .sw{display:flex;gap:3px}
-.skin .sw i{display:block;width:16px;height:16px;border-radius:50%}
-.skin b{flex:1;font-size:14px}
-.skin button{width:auto;margin:0;padding:8px 12px;font-size:12px;min-width:84px}
-.skin button.buy{background:var(--amber);color:var(--ink);border-color:var(--amber)}
-.skin button.locked{opacity:.55}
-.skin button:disabled{opacity:.5;cursor:default}
-#hint{position:absolute;left:0;right:0;top:340px;text-align:center;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--chalk);opacity:.7;pointer-events:none;transition:opacity .6s}
-#end{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(4,10,16,.82);z-index:9}
-#end .card{max-height:94vh;overflow-y:auto;width:min(320px,88vw);background:var(--ink-2);border:1px solid var(--amber-dim);border-radius:18px;padding:24px}
-#end h1{margin:6px 0 2px;font-size:30px;font-weight:800;letter-spacing:-.02em}
-#end dl{margin:16px 0 8px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-family:var(--mono);font-size:12px}
-#end dt{opacity:.55;text-transform:uppercase;letter-spacing:.1em;font-size:10px;align-self:center}
-#end dd{margin:0;text-align:right;color:var(--chalk);font-variant-numeric:tabular-nums}
-#end button{width:100%;margin-top:10px;padding:13px;border-radius:12px;border:1px solid var(--amber-dim);background:transparent;color:var(--chalk);font-family:var(--display);font-weight:800;font-size:15px;cursor:pointer}
-#end button.primary{background:var(--amber);color:var(--ink);border-color:var(--amber)}
-button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
-#support{position:fixed;left:0;right:0;top:0;height:34px;display:flex;align-items:center;justify-content:center;gap:8px;z-index:4;font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:var(--chalk);text-decoration:none;background:linear-gradient(90deg,rgba(255,179,71,.08),rgba(255,179,71,.2),rgba(255,179,71,.08));border-bottom:1px solid var(--amber-dim)}
-#support b{color:var(--amber)}
-details.about{margin-top:14px;border-top:1px solid var(--amber-dim);padding-top:10px;font-size:13px;line-height:1.5;color:var(--chalk);opacity:.9}
-details.about summary{cursor:pointer;color:var(--amber);font-weight:700;font-size:13px;padding:4px 0}
-details.about h2{font-size:14px;margin:10px 0 4px;color:var(--chalk)}
-details.about p{margin:6px 0}
-details.about a,.legal a{color:var(--amber)}
-.legal{margin:10px 0 0;font-size:12px;text-align:center;opacity:.85}
-details.about ul{margin:6px 0;padding-left:18px}
-a.coffeeBtn{display:block;margin-top:10px;padding:12px;border-radius:12px;background:#ffdd57;color:#1a1200;text-align:center;font-weight:800;font-size:14px;text-decoration:none;font-family:var(--display)}
-#bannerSlot{display:none;position:fixed;left:0;right:0;bottom:0;height:50px;text-align:center;z-index:3}
-@media (prefers-reduced-motion:reduce){#toast.show,#flash.go,.pw[data-nudge="1"]{animation-duration:.01s;animation-iteration-count:1}}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--sans);-webkit-text-size-adjust:100%}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;letter-spacing:-.01em;text-decoration:none}
+.brand i{width:14px;height:14px;background:var(--fg);display:block}
+.tog{display:flex;align-items:center;gap:8px;background:none;border:1px solid var(--line);color:var(--fg);border-radius:999px;padding:6px 12px;font:12px var(--mono);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.tog:hover{border-color:var(--fg)}
+.tog svg{width:14px;height:14px}
+.hero{padding:56px 0 34px}
+.lbl{font:12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mid)}
+h1{margin:14px 0 0;font-size:clamp(34px,6.4vw,64px);line-height:1.02;letter-spacing:-.035em;font-weight:800;max-width:14ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px;padding-bottom:16px}
+.card{display:flex;flex-direction:column;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden;transition:border-color .15s,transform .15s}
+.card:hover,.card:focus-visible{border-color:var(--fg);transform:translateY(-2px)}
+.card:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+.art{aspect-ratio:16/10;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+.art svg{width:100%;height:100%;display:block;color:var(--fg)}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.num{font:12px var(--mono);color:var(--mid)}
+.tag{font:11px var(--mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--fg);padding:1px 6px;border-radius:2px}
+h2{margin:2px 0 0;font-size:26px;letter-spacing:-.02em;line-height:1.1}
+.desc{margin:0;color:var(--mid);font-size:15px}
+.meta{margin-top:auto;padding-top:12px;font:12px var(--mono);color:var(--mid)}
+.go{font:600 14px var(--sans);color:var(--fg)}
+.card:hover .go{text-decoration:underline}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px 40px;padding:34px 0 10px;border-top:1px solid var(--line);margin-top:34px}
+.more h3{margin:0 0 6px;font-size:16px}
+.more p{margin:0;color:var(--mid);font-size:15px}
+footer{margin-top:40px;padding:22px 0 40px;border-top:1px solid var(--line);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 16px}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer p{margin:0;color:var(--mid)}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 </style>
 </head>
 <body>
-<a id="support" class="coffee" href="https://buymeacoffee.com/maxgame" target="_blank" rel="noopener">☕ Free game. <b>Buy me a coffee</b></a>
-<div id="wrap">
-<canvas id="gl"></canvas>
-<canvas id="ov"></canvas>
-<div id="hud">
-<div id="scoreRow"><span class="lbl">Score</span><span class="lbl" id="best">Best 0</span></div>
-<div id="score">0</div>
-<div id="comboBar"><div id="comboFill"></div></div>
-<div id="comboTxt"></div>
-<div id="topname"></div>
-<div id="charge"></div>
-<button class="tiny" id="btnBuzz" type="button">Buzz on</button>
-<button class="tiny" id="btnSound" type="button">Sound on</button>
-<div id="nextLbl" class="lbl">Next</div>
-<div id="era" class="lbl">Era 0 &middot; &times;1.0</div>
-<div id="hint">Tap to drop &middot; merge twins to grow them<br>planets and stars each grow into a Black Hole</div>
-<div id="toast"></div>
-<div id="tip" role="status"></div>
-<div id="flash"></div>
-<div id="dock">
-<button class="pw" id="pwBomb" type="button" data-k="bomb">
-<svg viewBox="0 0 24 24"><circle cx="11" cy="14" r="6.5"/><path d="M15.5 9.5 18 7M18 3.5v2M20.5 5.5h-2"/></svg>
-<span><b>Bomb</b><small>Clear patch</small></span><span class="cnt">3</span>
-</button>
-<button class="pw" id="pwUpgrade" type="button" data-k="upgrade">
-<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 13l4-4 4 4M8 17l4-4 4 4"/></svg>
-<span><b>Upgrade</b><small>Next tier</small></span><span class="cnt">3</span>
-</button>
-<button class="pw" id="pwShake" type="button" data-k="shake">
-<svg viewBox="0 0 24 24"><path d="M3 8q3-3 6 0t6 0 6 0M3 13q3-3 6 0t6 0 6 0M3 18q3-3 6 0t6 0 6 0"/></svg>
-<span><b>Shake</b><small>Settle pile</small></span><span class="cnt">3</span>
-</button>
+<div class="wrap">
+<header>
+<a class="brand" href="/"><i></i>My Play Game</a>
+<button class="tog" id="tog" type="button" aria-label="Switch light or dark mode"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg><span id="togTxt">Dark</span></button>
+</header>
+<section class="hero">
+<div class="lbl">Free browser games &middot; no download &middot; no sign-up</div>
+<h1>Pick a game and play it right here.</h1>
+</section>
+<main class="grid">
+<a class="card" href="/planet-merge/" data-game="planet-merge">
+<div class="art"><svg viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+<rect x="120" y="22" width="80" height="160" rx="10"/>
+<path d="M120 52h80" stroke-dasharray="4 5" opacity=".5"/>
+<path d="M160 6v22" stroke-dasharray="3 4"/>
+<circle cx="160" cy="36" r="7" fill="currentColor"/>
+<circle cx="140" cy="164" r="16"/><circle cx="176" cy="160" r="20" fill="currentColor"/>
+<circle cx="137" cy="128" r="12" fill="currentColor"/><circle cx="168" cy="122" r="14"/>
+<circle cx="150" cy="98" r="8"/><circle cx="183" cy="94" r="9" fill="currentColor"/>
+<ellipse cx="176" cy="160" rx="30" ry="6" opacity=".35"/>
+</svg></div>
+<div class="body">
+<div class="row"><span class="num">01 &middot; Puzzle</span><span class="tag" hidden>Last played</span></div>
+<h2>Planet Merge</h2>
+<p class="desc">Drop planets, merge twins into bigger worlds and make a black hole.</p>
+<div class="row meta"><span class="best">Daily challenge &middot; skins</span><span class="go">Play &rarr;</span></div>
 </div>
+</a>
+<a class="card" href="/moonbow/" data-game="moonbow">
+<div class="art"><svg viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+<circle cx="262" cy="42" r="18" fill="currentColor"/>
+<path d="M30 150h86l-18 30H52z"/><path d="M218 112h62l-14 24h-34z"/>
+<circle cx="66" cy="102" r="7" fill="currentColor"/><path d="M66 109v22M66 131l-7 19M66 131l7 19M66 115l16-6M66 115l-10 4"/>
+<path d="M80 92q12 16 4 34" /><path d="M80 92L58 119 84 126" opacity=".45" stroke-width="1"/>
+<circle cx="248" cy="62" r="6"/><path d="M248 68v20M248 88l-6 22M248 88l6 22M248 74l-14-4M248 74l8 4"/>
+<path d="M92 108Q160 30 238 80" stroke-dasharray="3 6" opacity=".6"/>
+<path d="M150 64l10-6" stroke-width="2.5"/>
+<circle cx="170" cy="128" r="6" fill="currentColor"/>
+</svg></div>
+<div class="body">
+<div class="row"><span class="num">02 &middot; Archery</span><span class="tag" hidden>Last played</span></div>
+<h2>Moonbow</h2>
+<p class="desc">A night archery duel on floating islands. Drag back, release, aim for the head.</p>
+<div class="row meta"><span class="best">11 enemies &middot; a boss</span><span class="go">Play &rarr;</span></div>
 </div>
+</a>
+</main>
+<section class="more">
+<div><h3>Play on any device</h3><p>Every game runs in your browser on phones, tablets and computers. Nothing to install, no account. Your scores stay on your own device.</p></div>
+<div><h3>New to a game?</h3><p>Read the <a href="/how-to-play.html">how-to-play guide</a> for the rules, tips and answers to common questions.</p></div>
+<div><h3>Free to play</h3><p>The games are free. The site may show ads from Google to keep them that way. See the <a href="/privacy.html">privacy policy</a>.</p></div>
+</section>
+<footer>
+<nav><a href="/how-to-play.html">How to play</a><a href="/about.html">About</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/contact.html">Contact</a></nav>
+<p>&copy; 2026 My Play Game &middot; myplaygame.space</p>
+</footer>
 </div>
-<div id="bannerSlot"></div>
-<div id="menu" class="scrim"><div class="card">
-<div class="lbl">Drop &middot; merge &middot; make a Black Hole</div>
-<h1>Planet Merge</h1>
-<div class="row2"><span>Stardust</span><b id="mDust">0</b></div>
-<div class="row2"><span>Best score</span><span id="mBest">0</span></div>
-<p class="gift" id="mGift"></p>
-<button class="primary" id="mPlay" type="button">&#9654; Play</button>
-<button id="mDaily" type="button"><b>Daily challenge</b><small></small></button>
-<button id="mSkins" type="button">Planet skins</button>
-<label class="boost"><input type="checkbox" id="mBoost"><span id="mBoostLbl"></span></label>
-<div class="lbl" style="margin-top:14px">Missions</div>
-<ul class="ms" id="mMissions"></ul>
-<a class="coffee coffeeBtn" href="https://buymeacoffee.com/maxgame" target="_blank" rel="noopener">☕ Enjoying it? Buy me a coffee</a>
-<details class="about">
-<summary>How to play Planet Merge</summary>
-<h2>A free space merge puzzle game</h2>
-<p>Tap or click to drop a planet into the glass column. When two matching worlds touch, they merge into a bigger one. Planets grow from dust to Jupiter, and two Jupiters make a black hole. Stars fall into the same column and grow their own way, from a red dwarf through ten glowing colours to a white giant, and two white giants also collapse into a black hole. Planets only merge with planets and stars only with stars. Each black hole starts a new era with a higher score multiplier.</p>
-<p>Keep the stack below the red line. If planets stay above it, the orbit breaks and the game is over.</p>
-<h2>Tips</h2>
-<ul>
-<li>Keep small planets on one side and big ones on the other.</li>
-<li>Chain merges quickly to build a combo. A big combo starts Supernova Rush with double points.</li>
-<li>Use power-ups when the stack gets close to the line. You earn a new one every 20 merges.</li>
-<li>Play the daily challenge for a new twist every day and extra Stardust.</li>
-</ul>
-<p>Planet Merge runs in your browser on phones, tablets and computers. There's nothing to download and no sign-up. Your progress is saved on your own device. The game is free, and the site may show ads from Google to keep it that way. See the <a href="privacy.html">privacy policy</a>. For every world, power-up and more tips, read the <a href="how-to-play.html">full guide and FAQ</a>.</p>
-</details>
-<p class="legal"><a href="how-to-play.html">How to play &amp; FAQ</a> &middot; <a href="about.html">About</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="contact.html">Contact</a></p>
-</div></div>
-<div id="shop" class="scrim"><div class="card">
-<div class="lbl">Spend Stardust</div>
-<h1>Planet skins</h1>
-<div class="row2"><span>You have</span><b id="sDust">0</b></div>
-<div id="sList" style="margin-top:10px"></div>
-<button id="sBack" type="button">Back</button>
-</div></div>
-<div id="end"><div class="card">
-<div class="lbl">Game over</div>
-<h1 id="eTitle">Orbit breached</h1>
-<dl>
-<dt>Score</dt><dd id="eScore"></dd>
-<dt id="eBestLbl">Best</dt><dd id="eBest"></dd>
-<dt>Highest world</dt><dd id="eTier"></dd>
-<dt>Era reached</dt><dd id="eEra"></dd>
-<dt>Stardust</dt><dd id="eDust" style="color:var(--amber)"></dd>
-</dl>
-<p class="note" id="eNote"></p>
-<ul class="ms" id="eMissions"></ul>
-<button class="primary" id="btnCont" type="button">&#9654; Continue (free, once per run)</button>
-<button id="btnAgain" type="button">Play again</button>
-<button id="btn2x" type="button">&#9654; Watch ad: double Stardust</button>
-<a class="coffee coffeeBtn" href="https://buymeacoffee.com/maxgame" target="_blank" rel="noopener">☕ Support the game: buy me a coffee</a>
-<button id="btnMenu" type="button">Menu</button>
-</div></div>
-<script src="g-79be119853.js"></script>
+<script>
+(function(){
+var root = document.documentElement, btn = document.getElementById('tog'), txt = document.getElementById('togTxt');
+function dark(){ var t = root.dataset.theme; return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; }
+function label(){ txt.textContent = dark() ? 'Light' : 'Dark'; }
+btn.onclick = function(){ root.dataset.theme = dark() ? 'light' : 'dark'; try { localStorage.setItem('mpg_theme', root.dataset.theme); } catch(e) {} label(); };
+label();
+// returning players: show their best score and mark the game they played last
+var best = {'planet-merge': 'pm_best', 'moonbow': 'mb_best'}, last = null;
+try { last = localStorage.getItem('mpg_last'); } catch(e) {}
+document.querySelectorAll('.card').forEach(function(c){
+var g = c.dataset.game, b = 0;
+try { b = +localStorage.getItem(best[g]) || 0; } catch(e) {}
+if (b > 0) c.querySelector('.best').textContent = 'Your best ' + b.toLocaleString();
+if (g === last) c.querySelector('.tag').hidden = false;
+});
+})();
+</script>
 </body>
 </html>

@@ -1,0 +1,25 @@
+{
+  "name": "Planet Merge",
+  "short_name": "Planet Merge",
+  "description": "Drop planets, merge twins and make a black hole. A free space merge puzzle game.",
+  "id": "/planet-merge/",
+  "start_url": "/planet-merge/",
+  "scope": "/planet-merge/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07121b",
+  "theme_color": "#07121b",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

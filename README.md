@@ -1,5 +1,8 @@
-# Planet Merge
+# My Play Game
 
-Drop planets, merge twins into bigger worlds, and keep them below the line. A free browser game with no sign-up.
+Free browser games at https://myplaygame.space/
 
-Play: https://myplaygame.space/
+- Planet Merge: https://myplaygame.space/planet-merge/
+- Moonbow: https://myplaygame.space/moonbow/
+
+No download, no sign-up.
