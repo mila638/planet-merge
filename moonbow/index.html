@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Moonbow: Free Archery Duel Game Online</title>
-<meta name="description" content="A night archery duel on floating islands. Drag back to aim, go for the head, shoot fruit to heal and beat 11 archers and the Warlord. Free in your browser, no sign-up.">
+<meta name="description" content="A night archery duel on floating islands. Drag back to aim, go for the head, shoot fruit to heal and face endless archers and Warlord bosses. Free in your browser, no sign-up.">
 <link rel="canonical" href="https://myplaygame.space/moonbow/">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#080b22">
@@ -25,7 +25,7 @@
 <meta name="twitter:description" content="A night archery duel on floating islands. Free, no sign-up.">
 <meta name="twitter:image" content="https://myplaygame.space/moonbow/og-moonbow.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"VideoGame","name":"Moonbow","url":"https://myplaygame.space/moonbow/","image":"https://myplaygame.space/moonbow/og-moonbow.png","description":"A free night archery duel on floating islands. Drag back and release to shoot, aim for the head, knock enemies off their islands and shoot fruit to heal. Eleven enemies per round, from a plain archer to the Warlord boss.","genre":["Action","Archery","Casual"],"gamePlatform":["Web browser","Mobile web"],"applicationCategory":"Game","operatingSystem":"Any","playMode":"SinglePlayer","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+{"@context":"https://schema.org","@type":"VideoGame","name":"Moonbow","url":"https://myplaygame.space/moonbow/","image":"https://myplaygame.space/moonbow/og-moonbow.png","description":"A free, endless night archery duel on floating islands. Drag back and release to shoot, aim for the head, knock enemies off their islands and shoot fruit to heal. Enemies never stop coming, with a Warlord boss every eleventh.","genre":["Action","Archery","Casual"],"gamePlatform":["Web browser","Mobile web"],"applicationCategory":"Game","operatingSystem":"Any","playMode":"SinglePlayer","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
 </script>
 <script defer data-site="nt_bJYzwcMe9An7" data-outbound data-files src="https://in.nordtally.com/s.js"></script>
 <script defer data-forms data-404 src="https://in.nordtally.com/s.auto.js"></script>
@@ -61,6 +61,14 @@ canvas{position:absolute;left:0;top:0;width:960px;height:540px;display:block}
 #toast.show{animation:toast 1.5s ease-out}
 @keyframes toast{0%{opacity:0;transform:translateY(8px)}15%{opacity:1;transform:none}75%{opacity:1}100%{opacity:0;transform:translateY(-10px)}}
 #hint{position:absolute;left:0;right:0;bottom:30px;text-align:center;font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.7;pointer-events:none;transition:opacity .6s}
+#prog{font-size:26px}
+body.fs #wrap{border-radius:0;box-shadow:none}
+#turn{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(4,6,20,.86);z-index:10}
+#turn .card,#end .card{width:min(330px,88vw);background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:24px}
+#turn h1{margin:6px 0 8px;font-size:30px;font-weight:800;letter-spacing:-.02em}
+#turn p{margin:0 0 6px;font-family:var(--mono);font-size:12px;line-height:1.6;opacity:.8}
+#turn button{display:block;width:100%;margin-top:10px;padding:13px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--moon);font-family:var(--display);font-weight:800;font-size:15px;cursor:pointer}
+#turn button.primary{background:var(--teal);color:var(--night);border-color:var(--teal)}
 #end{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(4,6,20,.8);z-index:9}
 #end .card{width:min(330px,88vw);background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:24px}
 #end h1{margin:6px 0 2px;font-size:30px;font-weight:800;letter-spacing:-.02em}
@@ -80,8 +88,8 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--teal);outline-offse
 <canvas id="ov"></canvas>
 <div id="hud">
 <div id="hudL"><div class="lbl">Score</div><div id="score">0</div></div>
-<div id="hudC"><div id="prog">0 / 11</div><div class="lbl" id="round">Round 1</div></div>
-<div id="hudR"><a class="tiny" href="/">All games</a><button class="tiny" id="btnSound" type="button">Sound on</button></div>
+<div id="hudC"><div id="prog">0</div><div class="lbl" id="round">Defeated</div></div>
+<div id="hudR"><a class="tiny" href="/">All games</a><button class="tiny" id="btnFull" type="button">Full screen</button><button class="tiny" id="btnSound" type="button">Sound on</button></div>
 <div id="toast"></div>
 <div id="hint">Drag back &amp; release to shoot &middot; aim for the head</div>
 </div>
@@ -93,14 +101,21 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--teal);outline-offse
 <dt>Score</dt><dd id="eScore"></dd>
 <dt>Best</dt><dd id="eBest"></dd>
 <dt>Defeated</dt><dd id="eKills"></dd>
-<dt>Round</dt><dd id="eRound"></dd>
+<dt>Most defeated</dt><dd id="eRound"></dd>
 </dl>
 <p class="note" id="eNote"></p>
 <button class="primary" id="btnCont" type="button">&#9654; Watch ad to continue</button>
 <button id="btnAgain" type="button">Play again</button>
 <a class="btn" href="/">All games</a>
 </div></div>
+<div id="turn"><div class="card">
+<div class="lbl">Moonbow plays sideways</div>
+<h1>Turn your phone</h1>
+<p id="tText">Play full screen and the game turns sideways for you, with no browser bars in the way.</p>
+<button class="primary" id="tFull" type="button">&#9654; Play full screen</button>
+<button id="tHere" type="button">Play this way</button>
+</div></div>
 <script>try{localStorage.setItem('mpg_last','moonbow')}catch(e){}</script>
-<script src="g-a65dceba5e.js"></script>
+<script src="g-abf771a0d7.js"></script>
 </body>
 </html>

@@ -106,7 +106,7 @@
 <p>Yes. On Android the phone can buzz on merges; you can switch this off with the Buzz button. Sound can be switched off with the Sound button.</p>
 
 <h2 id="moonbow">Moonbow</h2>
-<p>Moonbow is a night archery duel on floating islands. You stand on the left island and can't move or jump, so every fight is about your aim. Eleven enemies come at you each round, one at a time, each with its own weapon, trick and island.</p>
+<p>Moonbow is an endless night archery duel on floating islands. You stand on the left island and can't move or jump, so every fight is about your aim. Enemies come at you one at a time, each with its own weapon, trick and island, and they never stop coming. See how many you can defeat.</p>
 <p><a class="play" href="/moonbow/">&#9654; Play Moonbow</a></p>
 
 <h3>Aiming and shooting</h3>
@@ -121,9 +121,10 @@
 <tr><th>Where you hit</th><th>Enemy</th><th>You</th></tr>
 <tr><td>Head</td><td>Defeated in one shot (the Warlord loses 40% of his health)</td><td>Double damage</td></tr>
 <tr><td>Body</td><td>Normal damage</td><td>Normal damage</td></tr>
-<tr><td>Legs</td><td>Loses a quarter of his health</td><td>Less damage</td></tr>
+<tr><td>Arm</td><td>Less damage, and his shot is spoiled</td><td>Less damage, and your next shot waits a moment</td></tr>
+<tr><td>Legs</td><td>Loses a quarter of his health and drops to one knee</td><td>Less damage, and you drop to one knee</td></tr>
 </table>
-<p>Every hit also pushes the enemy back along his island. Push him off the edge and he falls into the void: "Knocked off!" Fallen archers tumble like rag dolls.</p>
+<p>Bodies react to every hit: a leg shot drops an archer to one knee for a moment (his head is lower then), an arm shot knocks his bow down, and a headshot snaps his head back. Arrows stay stuck where they land. Every hit also pushes the enemy back along his island. Push him off the edge and he falls into the void: "Knocked off!" Fallen archers tumble like rag dolls.</p>
 
 <h3>Fruit</h3>
 <ul>
@@ -146,22 +147,22 @@
 <tr><td>Ninja</td><td>Fans of shuriken. Dashes between islands.</td></tr>
 <tr><td>Warlord</td><td>The boss: every weapon, lots of health and a rage.</td></tr>
 </table>
-<p>After the Warlord a new round starts with tougher enemies: more health, more damage and faster shots. You get some health back between rounds.</p>
+<p>The first ten enemies always come in the same order, then the Warlord. After that the enemies come in a random mix with a Warlord every eleventh enemy, and each one is a little tougher than the last: more health, more damage, faster and more accurate shots. You get 30 health back each time you defeat a Warlord.</p>
 
 <h3>Tips</h3>
 <ul>
 <li>Your arrows can knock enemy arrows, axes and bombs out of the air. A bomb you hit explodes where it is.</li>
 <li>Go for the head on everyone but the Warlord. On the Warlord, three headshots do most of the work.</li>
-<li>Leg shots push hardest. Two leg shots near the edge of a small island often knock an enemy off.</li>
+<li>Leg shots push hardest. Two leg shots near the edge of a small island often knock an enemy off. A kneeling enemy can't shoot.</li>
 <li>Shoot the Knight while he aims: that is when his shield is down.</li>
 <li>Save a cherry for the Warlord if you can.</li>
 </ul>
 
 <h3>Moonbow questions</h3>
 <p><b>Can I play on my phone?</b></p>
-<p>Yes. Moonbow is a wide game. On a phone held upright it turns sideways, so turn your phone to play.</p>
+<p>Yes. Moonbow is a wide game. On a phone held upright, tap Play full screen and it turns sideways for you, with no browser bars in the way. Where full screen isn't available, such as on iPhone, turn your phone sideways or play it turned.</p>
 <p><b>What happens when I lose?</b></p>
-<p>You can continue once per run with half your health, or start again. Your best score is saved on your device.</p>
+<p>You can continue once per run with half your health, or start again. Your best score and the most enemies you have defeated are saved on your device.</p>
 </main>
 <footer><nav><a href="/">Games</a> <a href="/how-to-play.html" aria-current="page">How to play</a> <a href="/about.html">About</a> <a href="/privacy.html">Privacy</a> <a href="/terms.html">Terms</a> <a href="/contact.html">Contact</a></nav><p>&copy; 2026 My Play Game &middot; myplaygame.space</p></footer>
 <script>(function(){var r=document.documentElement,b=document.getElementById('tog');function d(){var t=r.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches;}function l(){b.textContent=d()?'Light':'Dark';}b.onclick=function(){r.dataset.theme=d()?'light':'dark';try{localStorage.setItem('mpg_theme',r.dataset.theme);}catch(e){}l();};l();})();</script>
