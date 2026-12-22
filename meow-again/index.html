@@ -95,7 +95,14 @@ body{background:#7fd6ff}
 </div></section>
 <noscript><p style="position:fixed;inset:20px;color:#2b1a55">Meow Again needs JavaScript to run.</p></noscript>
 <script>try{localStorage.setItem('mpg_last','meow-again')}catch(e){}</script>
-<script src="/lib/three-10925d018a.js"></script>
-<script src="g-13af1a0e57.js"></script>
+<script>
+// no 3D on this device: say so instead of showing a dead Play button
+(function(){
+function no3d(){ var b = document.getElementById('btnPlay'), m = document.getElementById('mBest'); b.style.display = 'none'; m.innerHTML = "This browser can't show 3D graphics. Update it or turn on graphics acceleration, or try <a href=\"/planet-merge/\" style=\"color:#fff\">Planet Merge</a>."; }
+var c = document.createElement('canvas'), ok = false; try { var gl = c.getContext('webgl2'); ok = !!gl; if (gl && gl.getExtension('WEBGL_lose_context')) gl.getExtension('WEBGL_lose_context').loseContext(); } catch(e) {}
+if (!ok) return no3d();
+['/lib/three-10925d018a.js', 'g-10f9a2e086.js'].forEach(function(u){ var s = document.createElement('script'); s.src = u; s.async = false; s.onerror = no3d; document.body.appendChild(s); });
+})();
+</script>
 </body>
 </html>
