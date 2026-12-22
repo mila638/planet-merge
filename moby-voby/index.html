@@ -120,7 +120,7 @@ body{background:#2b1a78}
 function no3d(){ var m = document.getElementById('mTop'); document.querySelectorAll('#menu .go, #menu .ups, #menu .stat').forEach(function(e){ e.style.display = 'none'; }); m.innerHTML = "This browser can't show 3D graphics. Update it or turn on graphics acceleration, or try <a href=\"/planet-merge/\" style=\"color:#fff\">Planet Merge</a>."; }
 var c = document.createElement('canvas'), ok = false; try { var gl = c.getContext('webgl2'); ok = !!gl; if (gl && gl.getExtension('WEBGL_lose_context')) gl.getExtension('WEBGL_lose_context').loseContext(); } catch(e) {}
 if (!ok) return no3d();
-['/lib/three-e99fff2d6b.js', 'g-ff266e3717.js'].forEach(function(u){ var s = document.createElement('script'); s.src = u; s.async = false; s.onerror = no3d; document.body.appendChild(s); });
+['/lib/three-e99fff2d6b.js', 'g-b507ebbfab.js'].forEach(function(u){ var s = document.createElement('script'); s.src = u; s.async = false; s.onerror = no3d; document.body.appendChild(s); });
 })();
 </script>
 </body>
