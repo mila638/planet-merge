@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Meow Again: Free 3D Cat Driving Game Online</title>
+<meta name="description" content="A 3D delivery game where all the traffic is you. Drive a cat across town, then do it again while every trip you already made drives beside you. Endless towns. Free, no download.">
+<link rel="canonical" href="https://myplaygame.space/meow-again/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#7fd6ff">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="My Play Game">
+<meta property="og:title" content="Meow Again: Free 3D Cat Driving Game">
+<meta property="og:description" content="Deliver, rewind, and dodge yourself. All the traffic in town is you, from your last trips. Free in your browser.">
+<meta property="og:url" content="https://myplaygame.space/meow-again/">
+<meta property="og:image" content="https://myplaygame.space/meow-again/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Meow Again: an orange cat driving through a toy town full of copies of itself">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meow Again: Free 3D Cat Driving Game">
+<meta name="twitter:description" content="All the traffic in town is you, from your last trips. Free, no sign-up.">
+<meta name="twitter:image" content="https://myplaygame.space/meow-again/og.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"Meow Again","url":"https://myplaygame.space/meow-again/","image":"https://myplaygame.space/logos/meow-again.jpg","description":"A free 3D delivery game. After every trip the town rewinds, and the trip you just made drives again as traffic. Dodge your own past selves, collect fish, win boost from close calls and clear town after town.","genre":["Action","Driving","Arcade"],"gamePlatform":["Web browser","Mobile web"],"applicationCategory":"Game","operatingSystem":"Any","playMode":"SinglePlayer","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script defer data-site="nt_bJYzwcMe9An7" data-outbound data-files src="https://in.nordtally.com/s.js"></script>
+<script defer data-forms data-404 src="https://in.nordtally.com/s.auto.js"></script>
+<script async data-ad-frequency-hint="90s" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1575402254567333"
+crossorigin="anonymous"></script>
+<script>window.adsbygoogle=window.adsbygoogle||[];var adBreak=adConfig=function(o){adsbygoogle.push(o);};</script>
+<link rel="preload" href="/fonts/chango.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/lib/game-001492bd.css">
+<style>
+:root{--ink:#2b1a55;--paper:#fff6e2;--hud:#ffe14d;--hot:#ff4a5f;--pop:#36c6ff;--disp:"Chango"}
+body{background:#7fd6ff}
+#hearts i{width:28px;height:25px;background:rgba(43,26,85,.35);clip-path:path("M14 25C10 25 4 21 4 17c0-3 4-4 6-6 2-2 6-2 8 0 2 2 6 3 6 6 0 4-6 8-10 8ZM3 13a3.200 3.800 0 1 1 .1 0ZM9.500 7.600a3.200 3.800 0 1 1 .1 0ZM18.500 7.600a3.200 3.800 0 1 1 .1 0ZM25 13a3.200 3.800 0 1 1 .1 0Z")}
+#hearts i.f{background:var(--hot)}
+#clock{display:inline-block;background:var(--ink);border-radius:18px;padding:7px 16px 5px;min-width:112px;font:34px/1 var(--disp);color:#fff;font-variant-numeric:tabular-nums}
+#clock.low{color:var(--hot);animation:tick .3s infinite alternate}@keyframes tick{to{transform:scale(1.14)}}
+.tc small{display:block;font-size:15px;margin-top:7px}.tc small b{font-size:19px}
+#map{position:absolute;left:calc(14px + env(safe-area-inset-left));bottom:calc(14px + env(safe-area-inset-bottom));width:clamp(104px,14vw,170px);border-radius:14px;border:4px solid var(--ink);opacity:.94}
+#boost{position:absolute;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));width:min(260px,40vw);transform:translateX(-50%);height:20px;border-radius:12px;border:3px solid var(--ink);background:rgba(43,26,85,.45);overflow:hidden}
+#bf{position:absolute;inset:0;background:#ff8a1f;transform-origin:0 0}#boost b{position:absolute;inset:0;text-align:center;font:400 11px/14px var(--disp);text-shadow:0 1px 0 var(--ink)}
+#zoom{all:unset;position:absolute;right:calc(18px + env(safe-area-inset-right));bottom:calc(26px + env(safe-area-inset-bottom));width:92px;height:92px;border-radius:50%;pointer-events:auto;display:none;place-items:center;text-align:center;font:17px/1 var(--disp);color:#fff;text-shadow:0 2px 0 var(--ink);background:radial-gradient(circle,#ff8a1f 58%,transparent 59%),conic-gradient(#ffe14d var(--p,40%),rgba(43,26,85,.6) 0);border:4px solid var(--ink);box-sizing:border-box;touch-action:none}
+#zoom:active{transform:scale(.93)}
+@media (pointer:coarse){#zoom{display:grid}#boost{display:none}}
+#card{position:absolute;left:50%;bottom:calc(9% + env(safe-area-inset-bottom));transform:translate(-50%,40px);opacity:0;transition:transform .35s cubic-bezier(.2,1.6,.4,1),opacity .2s;background:var(--paper);color:var(--ink);border:4px solid var(--ink);border-bottom-width:10px;border-radius:24px;padding:12px 24px 10px;text-align:center;white-space:nowrap}
+#card.on{opacity:1;transform:translate(-50%,0)}
+#card b{display:block;font:400 25px/1.1 var(--disp)}#card span{font-size:18px;font-weight:700}
+#vhs{position:fixed;inset:0;pointer-events:none;display:none;background:repeating-linear-gradient(0deg,rgba(43,26,85,.22) 0 3px,transparent 3px 7px),linear-gradient(90deg,rgba(255,0,90,.16),transparent 30% 70%,rgba(0,220,255,.18))}
+#vhs.on{display:block;animation:vhs .12s steps(2) infinite}@keyframes vhs{50%{background-position:0 4px,6px 0}}
+#vhs b{position:absolute;left:0;right:0;top:42%;text-align:center;font:400 clamp(36px,8vw,76px)/1 var(--disp);text-shadow:0 6px 0 var(--ink),-5px 0 0 #ff3d7f,5px 0 0 #36e0ff}
+@media (max-width:700px) and (orientation:portrait){#card{bottom:auto;top:calc(150px + env(safe-area-inset-top));padding:10px 18px 8px}#card b{font-size:21px}#card span{font-size:16px}#clock{font-size:36px}}
+@media (max-height:430px){#card{bottom:14px}#clock{font-size:34px}#map{width:110px}}
+@media (prefers-reduced-motion:reduce){#vhs.on,#clock.low{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hurt"></div>
+<div id="hud" class="dim">
+<div class="tl"><div id="hearts"></div><div id="score" class="num">0</div></div>
+<div class="tc"><div id="clock">0.0</div><small>Trip <b id="trip">1</b> of <span id="need">6</span></small></div>
+<div class="tr"><button class="ic snd" type="button" aria-label="Sound"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9zM16 8q3 4 0 8M19 5q5 7 0 14" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button><button class="ic full" type="button" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></button><button class="ic" id="btnPause" type="button" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor"/></svg></button></div>
+<canvas id="map" width="150" height="150"></canvas>
+<div id="boost"><div id="bf"></div><b>Space to zoom</b></div>
+<button id="zoom" type="button">Zoom</button>
+<div id="card"><b><span id="what" style="font:inherit"></span> by <span id="ride" style="font:inherit;text-transform:lowercase"></span></b><span id="tip"></span></div>
+<div id="toast"></div>
+<div id="sl" class="stick"><i></i></div>
+</div>
+<div id="vhs"><b>Rewind</b></div>
+<div id="white"></div>
+<section id="menu" class="panel left on">
+<div class="box">
+<h1>Meow<br>Again</h1>
+<p class="lead">Every trip you drive comes back as traffic. Deliver, rewind, and don't crash into yourself.</p>
+<button class="big" id="btnPlay" type="button">Play</button>
+<p class="best" id="mBest"></p>
+<p class="links"><a href="/">All games</a> <a href="/how-to-play.html#meow-again">How to play</a></p>
+</div>
+</section>
+<section id="pauseP" class="panel"><div class="box mid"><h2>Paused</h2><button class="big" id="btnRes" type="button">Resume</button><p class="links"><a href="/">All games</a> <a href="/how-to-play.html#meow-again">How to play</a></p></div></section>
+<section id="over" class="panel"><div class="box mid">
+<h2 id="oT">You hit you</h2>
+<div class="tot" id="oScore">0</div>
+<dl><dt>Best</dt><dd id="oBest"></dd><dt>Trips</dt><dd id="oTrips"></dd><dt>Close calls</dt><dd id="oClose"></dd><dt>Town</dt><dd id="oTown"></dd></dl>
+<button class="big alt" id="btnCont" type="button">Keep going, free</button>
+<button class="big" id="btnAgain" type="button">Play again</button>
+<p class="links"><a href="/">All games</a> <a href="/how-to-play.html#meow-again">How to play</a> <a href="/about.html">About</a> <a href="/privacy.html">Privacy</a> <a href="/terms.html">Terms</a> <a href="/contact.html">Contact</a></p>
+</div></section>
+<noscript><p style="position:fixed;inset:20px;color:#2b1a55">Meow Again needs JavaScript to run.</p></noscript>
+<script>try{localStorage.setItem('mpg_last','meow-again')}catch(e){}</script>
+<script src="/lib/three-10925d018a.js"></script>
+<script src="g-13af1a0e57.js"></script>
+</body>
+</html>

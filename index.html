@@ -4,11 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>My Play Game: Free Browser Games, No Download</title>
-<meta name="description" content="Free games you play in your browser on phone or PC. Planet Merge, a space merge puzzle, and Moonbow, a night archery duel. No download, no sign-up.">
+<meta name="description" content="Free games you play in your browser on phone or PC: Roundabang, a 3D planet shooter, Meow Again, a 3D cat driving game, Planet Merge and Moonbow. No download, no sign-up.">
 <link rel="canonical" href="https://myplaygame.space/">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f5f5f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#22104f">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -16,181 +15,107 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="My Play Game">
 <meta property="og:title" content="My Play Game: Free Browser Games">
-<meta property="og:description" content="Planet Merge and Moonbow. Free in your browser, no download, no sign-up.">
+<meta property="og:description" content="Roundabang, Meow Again, Planet Merge and Moonbow. Free in your browser, no download, no sign-up.">
 <meta property="og:url" content="https://myplaygame.space/">
-<meta property="og:image" content="https://myplaygame.space/og-home.png">
+<meta property="og:image" content="https://myplaygame.space/og-home.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="My Play Game: Free Browser Games">
-<meta name="twitter:description" content="Planet Merge and Moonbow. Free in your browser, no sign-up.">
-<meta name="twitter:image" content="https://myplaygame.space/og-home.png">
+<meta name="twitter:description" content="Roundabang, Meow Again, Planet Merge and Moonbow. Free, no sign-up.">
+<meta name="twitter:image" content="https://myplaygame.space/og-home.jpg">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"My Play Game","url":"https://myplaygame.space/"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://myplaygame.space/planet-merge/","name":"Planet Merge"},{"@type":"ListItem","position":2,"url":"https://myplaygame.space/moonbow/","name":"Moonbow"}]}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "My Play Game", "url": "https://myplaygame.space/"}, {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://myplaygame.space/roundabang/", "name": "Roundabang"}, {"@type": "ListItem", "position": 2, "url": "https://myplaygame.space/meow-again/", "name": "Meow Again"}, {"@type": "ListItem", "position": 3, "url": "https://myplaygame.space/planet-merge/", "name": "Planet Merge"}, {"@type": "ListItem", "position": 4, "url": "https://myplaygame.space/moonbow/", "name": "Moonbow"}]}]}
 </script>
+<link rel="preload" href="/fonts/bungee.woff2" as="font" type="font/woff2" crossorigin>
 <script>(function(){try{var t=localStorage.getItem('mpg_theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <script defer data-site="nt_bJYzwcMe9An7" data-outbound data-files src="https://in.nordtally.com/s.js"></script>
 <script defer data-forms data-404 src="https://in.nordtally.com/s.auto.js"></script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1575402254567333"
 crossorigin="anonymous"></script>
 <style>
-:root{--bg:#f5f5f2;--fg:#0a0a0a;--mid:#6b6b6b;--line:#d4d4cf;--card:#fff;
---sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,Menlo,Consolas,"Roboto Mono",monospace;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0a0a;--fg:#f2f2ef;--mid:#8f8f8f;--line:#2a2a2a;--card:#121212;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0a0a0a;--fg:#f2f2ef;--mid:#8f8f8f;--line:#2a2a2a;--card:#121212;color-scheme:dark}
+@font-face{font-family:"Bungee";src:url(/fonts/bungee.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Baloo 2";font-weight:600 800;src:url(/fonts/baloo2.woff2) format("woff2");font-display:swap}
+:root{--ink:#22104f;--bg:#fff4dc;--fg:#22104f;--mid:#5d4a86;--c1:#ff4f64;--c1b:#ff6d6f;--c2:#ffc21a;--c2b:#ffd34d;--c3:#6b3df2;--c3b:#8156ff;--c4:#10b3a4;--c4b:#2ccbb8;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#160a38;--fg:#fff4dc;--mid:#c3b3ea;--c1:#a3163f;--c1b:#b8274c;--c2:#c47a00;--c2b:#d68d10;--c3:#371a9e;--c3b:#4727ba;--c4:#07666b;--c4b:#0f7c7e;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#160a38;--fg:#fff4dc;--mid:#c3b3ea;--c1:#a3163f;--c1b:#b8274c;--c2:#c47a00;--c2b:#d68d10;--c3:#371a9e;--c3b:#4727ba;--c4:#07666b;--c4b:#0f7c7e;color-scheme:dark}
 *{box-sizing:border-box}
 html{background:var(--bg)}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--sans);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:600 17px/1.5 "Baloo 2",system-ui,sans-serif;-webkit-text-size-adjust:100%}
 a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
-header{display:flex;align-items:center;justify-content:space-between;padding:20px 0;border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;letter-spacing:-.01em;text-decoration:none}
-.brand i{width:14px;height:14px;background:var(--fg);display:block}
-.tog{display:flex;align-items:center;gap:8px;background:none;border:1px solid var(--line);color:var(--fg);border-radius:999px;padding:6px 12px;font:12px var(--mono);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
-.tog:hover{border-color:var(--fg)}
-.tog svg{width:14px;height:14px}
-.hero{padding:56px 0 34px}
-.lbl{font:12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mid)}
-h1{margin:14px 0 0;font-size:clamp(34px,6.4vw,64px);line-height:1.02;letter-spacing:-.035em;font-weight:800;max-width:14ch}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px;padding-bottom:16px}
-.card{display:flex;flex-direction:column;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden;transition:border-color .15s,transform .15s}
-.card:hover,.card:focus-visible{border-color:var(--fg);transform:translateY(-2px)}
-.card:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
-.art{aspect-ratio:16/10;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center}
-.art svg{width:100%;height:100%;display:block;color:var(--fg)}
-.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
-.row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.num{font:12px var(--mono);color:var(--mid)}
-.tag{font:11px var(--mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--fg);padding:1px 6px;border-radius:2px}
-h2{margin:2px 0 0;font-size:26px;letter-spacing:-.02em;line-height:1.1}
-.desc{margin:0;color:var(--mid);font-size:15px}
-.meta{margin-top:auto;padding-top:12px;font:12px var(--mono);color:var(--mid)}
-.go{font:600 14px var(--sans);color:var(--fg)}
-.card:hover .go{text-decoration:underline}
-.card.soon{border-style:dashed;background:transparent}
-.card.soon .art{border-bottom-style:dashed}
-.card.soon .art svg,.card.soon h2{color:var(--mid)}
-div.card.soon:hover{transform:none;border-color:var(--line)}
-.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px 40px;padding:34px 0 10px;border-top:1px solid var(--line);margin-top:34px}
-.more h3{margin:0 0 6px;font-size:16px}
-.more p{margin:0;color:var(--mid);font-size:15px}
-footer{margin-top:40px;padding:22px 0 40px;border-top:1px solid var(--line);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-footer nav{display:flex;flex-wrap:wrap;gap:6px 16px}
-footer a{text-decoration:none}
-footer a:hover{text-decoration:underline}
-footer p{margin:0;color:var(--mid)}
-@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px;padding:0 max(16px,env(safe-area-inset-left)) 0 max(16px,env(safe-area-inset-left));background:var(--ink);color:#fff}
+.brand{display:flex;align-items:center;gap:12px;margin:0;font:400 clamp(18px,4.6vw,24px)/1 "Bungee",system-ui,sans-serif;white-space:nowrap}
+.brand i{display:grid;grid-template-columns:13px 13px;gap:3px;transform:rotate(-8deg)}
+.brand i b{height:13px;border-radius:4px;background:#ff4f64}.brand i b:nth-child(2){background:#ffc21a}.brand i b:nth-child(3){background:#8156ff}.brand i b:nth-child(4){background:#2ccbb8}
+.tog{all:unset;box-sizing:border-box;cursor:pointer;width:46px;height:46px;border-radius:15px;display:grid;place-items:center;background:#ffc21a;color:var(--ink);border-bottom:5px solid #b87a00}
+.tog:active{transform:translateY(3px);border-bottom-width:2px}
+.tog svg{width:24px;height:24px}
+.rooms{display:flex;height:calc(100vh - 64px);height:calc(100svh - 64px);min-height:430px;max-height:980px;overflow:hidden}
+.room{position:relative;flex:1 1 0;min-width:0;display:grid;place-items:center;overflow:hidden;background:var(--c);transition:flex-grow .45s cubic-bezier(.2,1.2,.4,1);perspective:900px;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.room:nth-child(1){--c:var(--c1);--p:var(--c1b);--e:#7d0f3a}.room:nth-child(2){--c:var(--c2);--p:var(--c2b);--e:#a85a00}.room:nth-child(3){--c:var(--c3);--p:var(--c3b);--e:#1d0a70}.room:nth-child(4){--c:var(--c4);--p:var(--c4b);--e:#044a50}
+.pat{position:absolute;left:50%;top:50%;width:max(150vh,150vw);height:max(150vh,150vw);margin:calc(max(150vh,150vw)/-2) 0 0 calc(max(150vh,150vw)/-2);pointer-events:none}
+.room:nth-child(1) .pat{background:repeating-radial-gradient(circle,transparent 0 46px,var(--p) 46px 92px);animation:ring 9s linear infinite}
+.room:nth-child(2) .pat{background:repeating-conic-gradient(var(--p) 0 10deg,transparent 10deg 20deg);animation:turn 60s linear infinite}
+.room:nth-child(3) .pat{background:radial-gradient(circle,var(--p) 0 17px,transparent 18px) 0 0/84px 84px,radial-gradient(circle,var(--p) 0 8px,transparent 9px) 42px 42px/84px 84px;animation:drift 7s linear infinite}
+.room:nth-child(4) .pat{background:repeating-linear-gradient(115deg,transparent 0 34px,var(--p) 34px 68px);animation:slide 6s linear infinite}
+@keyframes ring{to{transform:scale(1.18)}}
+@keyframes turn{to{transform:rotate(1turn)}}
+@keyframes drift{to{transform:translate(84px,-84px)}}
+@keyframes slide{to{transform:translateX(75.03px)}}
+.logo{position:relative;width:min(88%,64vh,460px);aspect-ratio:1;transform-style:preserve-3d;animation:bob 3.6s ease-in-out infinite alternate}
+.room:nth-child(2) .logo{animation-delay:-1.1s}.room:nth-child(3) .logo{animation-delay:-2.3s}.room:nth-child(4) .logo{animation-delay:-3.1s}
+@keyframes bob{from{transform:translateY(8px) rotate(-1.6deg)}to{transform:translateY(-8px) rotate(1.6deg)}}
+.tile{display:block;width:100%;height:100%;border-radius:21%;border:clamp(5px,.55vw,9px) solid #fff;box-shadow:0 clamp(9px,1.3vw,18px) 0 var(--e);overflow:hidden;transform:rotateX(calc(var(--ry,0)*1deg)) rotateY(calc(var(--rx,0)*1deg)) scale(var(--s,1));transition:transform .18s ease-out,box-shadow .12s}
+.tile img{display:block;width:100%;height:100%;object-fit:cover}
+.room:focus-visible{outline:none}.room:focus-visible .tile{outline:6px solid var(--ink);outline-offset:5px}
+.room:active .tile{transform:translateY(12px) scale(.98);box-shadow:0 3px 0 var(--e)}
+@media (hover:hover) and (min-width:900px){.room:hover,.room:focus-visible{flex-grow:1.3}.room:hover .tile{--s:1.05}}
+@media (max-width:899px) and (orientation:portrait),(max-width:560px){.rooms{flex-wrap:wrap;max-height:none}.room{flex:1 1 50%;height:50%}.logo{width:min(86%,40vh)}}
+@media (max-height:500px) and (orientation:landscape){header{height:48px}.tog{width:38px;height:38px;border-radius:12px}.rooms{height:calc(100svh - 48px);min-height:240px}.logo{width:min(86%,66vh)}}
+.more{max-width:1040px;margin:0 auto;padding:46px 22px 26px}
+.more h2{font:400 clamp(26px,4.4vw,40px)/1.1 "Bungee",system-ui,sans-serif;margin:0 0 20px}
+.more div{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px 40px}
+.more h3{margin:0 0 2px;font-size:21px;font-weight:800;line-height:1.25}
+.more p{margin:0;color:var(--mid)}
+.more p a{color:var(--fg)}
+footer{background:var(--ink);color:#fff;padding:22px 22px calc(28px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 20px}footer a{padding:4px 0;text-decoration:none}footer a:hover{text-decoration:underline}footer p{margin:0;padding:4px 0;color:#c3b3ea}
+@media (prefers-reduced-motion:reduce){.pat,.logo{animation:none!important}.room,.tile{transition:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
 <header>
-<a class="brand" href="/"><i></i>My Play Game</a>
-<button class="tog" id="tog" type="button" aria-label="Switch light or dark mode"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg><span id="togTxt">Dark</span></button>
+<h1 class="brand"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>My Play Game</h1>
+<button class="tog" id="tog" type="button" aria-label="Switch light or dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
 </header>
-<section class="hero">
-<div class="lbl">Free browser games &middot; no download &middot; no sign-up</div>
-<h1>Pick a game and play it right here.</h1>
-</section>
-<main class="grid">
-<a class="card" href="/planet-merge/" data-game="planet-merge">
-<div class="art"><svg viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-<rect x="120" y="22" width="80" height="160" rx="10"/>
-<path d="M120 52h80" stroke-dasharray="4 5" opacity=".5"/>
-<path d="M160 6v22" stroke-dasharray="3 4"/>
-<circle cx="160" cy="36" r="7" fill="currentColor"/>
-<circle cx="140" cy="164" r="16"/><circle cx="176" cy="160" r="20" fill="currentColor"/>
-<circle cx="137" cy="128" r="12" fill="currentColor"/><circle cx="168" cy="122" r="14"/>
-<circle cx="150" cy="98" r="8"/><circle cx="183" cy="94" r="9" fill="currentColor"/>
-<ellipse cx="176" cy="160" rx="30" ry="6" opacity=".35"/>
-</svg></div>
-<div class="body">
-<div class="row"><span class="num">01 &middot; Puzzle</span><span class="tag" hidden>Last played</span></div>
-<h2>Planet Merge</h2>
-<p class="desc">Drop planets, merge twins into bigger worlds and make a black hole.</p>
-<div class="row meta"><span class="best">Daily challenge &middot; skins</span><span class="go">Play &rarr;</span></div>
-</div>
-</a>
-<a class="card" href="/moonbow/" data-game="moonbow">
-<div class="art"><svg viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-<circle cx="40" cy="38" r="16" fill="currentColor"/>
-<path d="M30 150h86l-18 30H52z"/><path d="M218 112h62l-14 24h-34z"/>
-<circle cx="66" cy="102" r="7" fill="currentColor"/><path d="M66 109v22M66 131l-7 19M66 131l7 19M66 115l16-6M66 115l-10 4"/>
-<path d="M80 92q12 16 4 34" /><path d="M80 92L58 119 84 126" opacity=".45" stroke-width="1"/>
-<circle cx="248" cy="62" r="6"/><path d="M248 68v20M248 88l-6 22M248 88l6 22M248 74l-14-4M248 74l8 4"/>
-<path d="M92 108Q160 30 238 80" stroke-dasharray="3 6" opacity=".6"/>
-<path d="M150 64l10-6" stroke-width="2.5"/>
-<circle cx="170" cy="128" r="6" fill="currentColor"/>
-</svg></div>
-<div class="body">
-<div class="row"><span class="num">02 &middot; Archery</span><span class="tag" hidden>Last played</span></div>
-<h2>Moonbow</h2>
-<p class="desc">An endless night archery duel on floating islands. Drag back, release, aim for the head.</p>
-<div class="row meta"><span class="best">Endless &middot; boss fights</span><span class="go">Play &rarr;</span></div>
-</div>
-</a>
-<div class="card soon" aria-disabled="true">
-<div class="art"><svg viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="128" y="68" width="64" height="64" rx="6" stroke-dasharray="5 6"/><path d="M152 92q8-10 16 0t-8 14v6"/><circle cx="160" cy="120" r="2" fill="currentColor"/></svg></div>
-<div class="body">
-<div class="row"><span class="num">03 &middot; Coming soon</span></div>
-<h2>New game</h2>
-<p class="desc">A new puzzle game is in the works.</p>
-<div class="row meta"><span>In the works</span></div>
-</div>
-</div>
-<div class="card soon" aria-disabled="true">
-<div class="art"><svg viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="128" y="68" width="64" height="64" rx="6" stroke-dasharray="5 6"/><path d="M152 92q8-10 16 0t-8 14v6"/><circle cx="160" cy="120" r="2" fill="currentColor"/></svg></div>
-<div class="body">
-<div class="row"><span class="num">04 &middot; Coming soon</span></div>
-<h2>New game</h2>
-<p class="desc">Something quick for short breaks.</p>
-<div class="row meta"><span>In the works</span></div>
-</div>
-</div>
-<div class="card soon" aria-disabled="true">
-<div class="art"><svg viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="128" y="68" width="64" height="64" rx="6" stroke-dasharray="5 6"/><path d="M152 92q8-10 16 0t-8 14v6"/><circle cx="160" cy="120" r="2" fill="currentColor"/></svg></div>
-<div class="body">
-<div class="row"><span class="num">05 &middot; Coming soon</span></div>
-<h2>New game</h2>
-<p class="desc">An arcade game with a twist.</p>
-<div class="row meta"><span>In the works</span></div>
-</div>
-</div>
-<a class="card soon" href="/contact.html">
-<div class="art"><svg viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="128" y="68" width="64" height="64" rx="6" stroke-dasharray="5 6"/><path d="M152 92q8-10 16 0t-8 14v6"/><circle cx="160" cy="120" r="2" fill="currentColor"/></svg></div>
-<div class="body">
-<div class="row"><span class="num">06 &middot; Coming soon</span></div>
-<h2>New game</h2>
-<p class="desc">Tell us what to make next.</p>
-<div class="row meta"><span>Ideas welcome</span><span class="go">Suggest &rarr;</span></div>
-</div>
-</a>
+<main class="rooms">
+<a class="room" href="/roundabang/" data-game="roundabang" aria-label="Play Roundabang, a 3D shooter on a tiny planet"><span class="pat"></span><span class="logo"><span class="tile"><img src="/logos/roundabang-640.webp" srcset="/logos/roundabang-360.webp 360w, /logos/roundabang-640.webp 640w, /logos/roundabang-1024.webp 1024w" sizes="(max-width:899px) 43vw, 24vw" width="640" height="640" alt="Roundabang logo" fetchpriority="high" draggable="false"></span></span></a>
+<a class="room" href="/meow-again/" data-game="meow-again" aria-label="Play Meow Again, a 3D cat driving game"><span class="pat"></span><span class="logo"><span class="tile"><img src="/logos/meow-again-640.webp" srcset="/logos/meow-again-360.webp 360w, /logos/meow-again-640.webp 640w, /logos/meow-again-1024.webp 1024w" sizes="(max-width:899px) 43vw, 24vw" width="640" height="640" alt="Meow Again logo" fetchpriority="high" draggable="false"></span></span></a>
+<a class="room" href="/planet-merge/" data-game="planet-merge" aria-label="Play Planet Merge, a space merge puzzle"><span class="pat"></span><span class="logo"><span class="tile"><img src="/logos/planet-merge-640.webp" srcset="/logos/planet-merge-360.webp 360w, /logos/planet-merge-640.webp 640w, /logos/planet-merge-1024.webp 1024w" sizes="(max-width:899px) 43vw, 24vw" width="640" height="640" alt="Planet Merge logo" fetchpriority="high" draggable="false"></span></span></a>
+<a class="room" href="/moonbow/" data-game="moonbow" aria-label="Play Moonbow, a night archery duel"><span class="pat"></span><span class="logo"><span class="tile"><img src="/logos/moonbow-640.webp" srcset="/logos/moonbow-360.webp 360w, /logos/moonbow-640.webp 640w, /logos/moonbow-1024.webp 1024w" sizes="(max-width:899px) 43vw, 24vw" width="640" height="640" alt="Moonbow logo" fetchpriority="high" draggable="false"></span></span></a>
 </main>
 <section class="more">
-<div><h3>Play on any device</h3><p>Every game runs in your browser on phones, tablets and computers. Nothing to install, no account. Your scores stay on your own device.</p></div>
-<div><h3>New to a game?</h3><p>Read the <a href="/how-to-play.html">how-to-play guide</a> for the rules, tips and answers to common questions.</p></div>
-<div><h3>Free to play</h3><p>The games are free. The site may show ads from Google to keep them that way. See the <a href="/privacy.html">privacy policy</a>.</p></div>
+<h2>Tap a logo, start playing</h2>
+<div>
+<section><h3>Play on any device</h3><p>Every game runs in your browser on phones, tablets and computers. Nothing to install, no account. Your scores stay on your own device.</p></section>
+<section><h3>New to a game?</h3><p>The <a href="/how-to-play.html">how-to-play guide</a> has the rules, tips and answers for <a href="/how-to-play.html#roundabang">Roundabang</a>, <a href="/how-to-play.html#meow-again">Meow Again</a>, <a href="/how-to-play.html#planet-merge">Planet Merge</a> and <a href="/how-to-play.html#moonbow">Moonbow</a>.</p></section>
+<section><h3>Free to play</h3><p>The games are free. The site may show ads from Google to keep them that way. See the <a href="/privacy.html">privacy policy</a>.</p></section>
+</div>
 </section>
 <footer>
 <nav><a href="/how-to-play.html">How to play</a><a href="/about.html">About</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/contact.html">Contact</a></nav>
 <p>&copy; 2026 My Play Game &middot; myplaygame.space</p>
 </footer>
-</div>
 <script>
 (function(){
-var root = document.documentElement, btn = document.getElementById('tog'), txt = document.getElementById('togTxt');
+var root = document.documentElement;
 function dark(){ var t = root.dataset.theme; return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; }
-function label(){ txt.textContent = dark() ? 'Light' : 'Dark'; }
-btn.onclick = function(){ root.dataset.theme = dark() ? 'light' : 'dark'; try { localStorage.setItem('mpg_theme', root.dataset.theme); } catch(e) {} label(); };
-label();
-// returning players: show their best score and mark the game they played last
-var best = {'planet-merge': 'pm_best', 'moonbow': 'mb_best'}, last = null;
-try { last = localStorage.getItem('mpg_last'); } catch(e) {}
-document.querySelectorAll('.card').forEach(function(c){
-var g = c.dataset.game, b = 0;
-try { b = +localStorage.getItem(best[g]) || 0; } catch(e) {}
-if (b > 0) c.querySelector('.best').textContent = 'Your best ' + b.toLocaleString();
-if (g === last) c.querySelector('.tag').hidden = false;
+document.getElementById('tog').onclick = function(){ root.dataset.theme = dark() ? 'light' : 'dark'; try { localStorage.setItem('mpg_theme', root.dataset.theme); } catch(e) {} };
+// the logo leans toward the mouse
+if (matchMedia('(hover:hover)').matches) document.querySelectorAll('.room').forEach(function(r){
+var t = r.querySelector('.tile');
+r.addEventListener('pointermove', function(e){ var b = r.getBoundingClientRect(); t.style.setProperty('--rx', ((e.clientX - b.left) / b.width - .5) * 26); t.style.setProperty('--ry', -((e.clientY - b.top) / b.height - .5) * 22); });
+r.addEventListener('pointerleave', function(){ t.style.setProperty('--rx', 0); t.style.setProperty('--ry', 0); });
 });
 })();
 </script>

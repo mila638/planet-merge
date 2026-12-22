@@ -1,12 +1,12 @@
 {
   "name": "My Play Game",
   "short_name": "My Play Game",
-  "description": "Free browser games: Planet Merge and Moonbow.",
+  "description": "Free browser games: Roundabang, Meow Again, Planet Merge and Moonbow.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#0a0a0a",
-  "theme_color": "#0a0a0a",
+  "background_color": "#22104f",
+  "theme_color": "#22104f",
   "icons": [
     {
       "src": "/icon-192.png",
