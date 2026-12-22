@@ -19,7 +19,7 @@
 <meta property="og:image" content="https://myplaygame.space/moby-voby/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Moby Voby: a little whale and its team facing a huge crowd">
+<meta property="og:image:alt" content="Moby Voby: a little blue hero and the team facing a huge red crowd">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Moby Voby: Free 3D Crowd Battle, 200 Themes">
 <meta name="twitter:description" content="Tiny team, giant crowd. 200 endless themes. Free, no sign-up.">
@@ -120,7 +120,7 @@ body{background:#2b1a78}
 function no3d(){ var m = document.getElementById('mTop'); document.querySelectorAll('#menu .go, #menu .ups, #menu .stat').forEach(function(e){ e.style.display = 'none'; }); m.innerHTML = "This browser can't show 3D graphics. Update it or turn on graphics acceleration, or try <a href=\"/planet-merge/\" style=\"color:#fff\">Planet Merge</a>."; }
 var c = document.createElement('canvas'), ok = false; try { var gl = c.getContext('webgl2'); ok = !!gl; if (gl && gl.getExtension('WEBGL_lose_context')) gl.getExtension('WEBGL_lose_context').loseContext(); } catch(e) {}
 if (!ok) return no3d();
-['/lib/three-514958639f.js', 'g-cb9aea301d.js'].forEach(function(u){ var s = document.createElement('script'); s.src = u; s.async = false; s.onerror = no3d; document.body.appendChild(s); });
+['/lib/three-e99fff2d6b.js', 'g-ff266e3717.js'].forEach(function(u){ var s = document.createElement('script'); s.src = u; s.async = false; s.onerror = no3d; document.body.appendChild(s); });
 })();
 </script>
 </body>
