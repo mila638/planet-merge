@@ -37,7 +37,6 @@ crossorigin="anonymous"></script>
 @font-face{font-family:"Bungee";src:url(/fonts/bungee.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Baloo 2";font-weight:600 800;src:url(/fonts/baloo2.woff2) format("woff2");font-display:swap}
 :root{--ink:#22104f;--bg:#fff4dc;--fg:#22104f;--mid:#5d4a86;--c1:#ff4f64;--c1b:#ff6d6f;--c2:#ffc21a;--c2b:#ffd34d;--c3:#6b3df2;--c3b:#8156ff;--c4:#10b3a4;--c4b:#2ccbb8;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#160a38;--fg:#fff4dc;--mid:#c3b3ea;--c1:#a3163f;--c1b:#b8274c;--c2:#c47a00;--c2b:#d68d10;--c3:#371a9e;--c3b:#4727ba;--c4:#07666b;--c4b:#0f7c7e;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#160a38;--fg:#fff4dc;--mid:#c3b3ea;--c1:#a3163f;--c1b:#b8274c;--c2:#c47a00;--c2b:#d68d10;--c3:#371a9e;--c3b:#4727ba;--c4:#07666b;--c4b:#0f7c7e;color-scheme:dark}
 *{box-sizing:border-box}
 html{background:var(--bg)}
@@ -109,7 +108,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:4px 20px}footer a{padding:4px 0;text-
 <script>
 (function(){
 var root = document.documentElement;
-function dark(){ var t = root.dataset.theme; return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; }
+function dark(){ return root.dataset.theme === 'dark'; }
 document.getElementById('tog').onclick = function(){ root.dataset.theme = dark() ? 'light' : 'dark'; try { localStorage.setItem('mpg_theme', root.dataset.theme); } catch(e) {} };
 // the logo leans toward the mouse
 if (matchMedia('(hover:hover)').matches) document.querySelectorAll('.room').forEach(function(r){

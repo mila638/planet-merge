@@ -1,8 +1,7 @@
-/* same colours as the home page; light or dark follows the device, the toggle overrides it (saved as mpg_theme) */
+/* same colours as the home page; bright for everyone, the toggle switches to dark (saved as mpg_theme) */
 @font-face{font-family:"Bungee";src:url(/fonts/bungee.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Baloo 2";font-weight:600 800;src:url(/fonts/baloo2.woff2) format("woff2");font-display:swap}
 :root{--ink:#22104f;--bg:#fff4dc;--fg:#22104f;--mid:#5d4a86;--line:#ecd9b0;--box:#fffbef;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#160a38;--fg:#fff4dc;--mid:#c3b3ea;--line:#3a2874;--box:#21114d;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#160a38;--fg:#fff4dc;--mid:#c3b3ea;--line:#3a2874;--box:#21114d;color-scheme:dark}
 html{background:var(--bg);scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font:500 17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
