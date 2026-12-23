@@ -3,6 +3,7 @@
 Free browser games at https://myplaygame.space/
 
 - Moby Voby: https://myplaygame.space/moby-voby/
+- Last Toy Standing (online with friends): https://myplaygame.space/last-toy-standing/
 - Roundabang: https://myplaygame.space/roundabang/
 - Meow Again: https://myplaygame.space/meow-again/
 - Planet Merge: https://myplaygame.space/planet-merge/
