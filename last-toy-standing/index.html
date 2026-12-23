@@ -66,6 +66,7 @@ h1{font-size:clamp(46px,7.4vw,96px);line-height:.88;letter-spacing:-.01em;color:
 #net{margin:0;font-size:16px;color:#ffe2b0}
 #seats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .seat{display:grid;grid-template-columns:46px 1fr;grid-template-rows:auto auto;align-content:center;column-gap:8px;background:rgba(255,243,220,.94);color:var(--ink);border-radius:15px;padding:5px 8px 4px 5px;box-shadow:inset 0 0 0 3px var(--c);min-height:56px}.seat img{grid-row:1/3;width:46px;height:46px}.seat b{font:800 16px/1.05 "Baloo 2";align-self:end}.seat span{font-size:13px;line-height:1.1;color:#7a5638}.seat.e{background:rgba(255,243,220,.14);color:#ffe9c4;box-shadow:inset 0 0 0 2px rgba(255,243,220,.25)}.seat.e i{grid-row:1/3;width:30px;height:30px;margin:auto;border-radius:50%;border:3px dashed rgba(255,243,220,.4)}.seat.e b{align-self:center;grid-row:1/3;font-weight:700}
+.pq{all:unset;box-sizing:border-box;cursor:pointer;align-self:center;margin:6px auto 0;background:rgba(42,20,10,.72);border-radius:14px;padding:9px 18px 7px;font:700 16px/1.2 "Baloo 2";color:#ffdca8}.pq b{font:400 17px/1.2 var(--disp);color:#fff3dc;margin-left:6px}.pq:hover{background:rgba(42,20,10,.95)}
 .opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.opts button{all:unset;box-sizing:border-box;cursor:pointer;background:rgba(42,20,10,.66);border-radius:14px;padding:8px 10px 6px;text-align:center;font-size:14px;line-height:1.15;color:#ffdca8}.opts b{display:block;font:400 19px/1.2 var(--disp);color:#fff3dc}.opts button:hover{background:rgba(42,20,10,.9)}
 #lobby .toys{margin:0 -4px;gap:7px}#lobby .toy{width:66px;border-radius:15px;padding:2px 2px 4px}#lobby .toy span{font-size:13px}#lobby .big{width:100%;margin-top:0}#lobby .inv .big{width:auto}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:16px}.foot button,.txt{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:6px 0;color:#ffe9c4;font-weight:700}
@@ -138,9 +139,9 @@ h1{font-size:clamp(46px,7.4vw,96px);line-height:.88;letter-spacing:-.01em;color:
 </div>
 </section>
 <section class="panel" id="joinP"><div class="box mid"><h2 id="jT"></h2><p class="lead" id="jS"></p><div id="jB" hidden><button class="big" id="retry" type="button">Try again</button><button class="big alt" id="jSolo" type="button">Play against bots</button></div><div class="spin"></div><button class="txt quit" type="button">Back to the menu</button></div></section>
-<section class="panel" id="pauseP"><div class="box mid"><h2>Menu</h2><p class="lead" id="pInfo"></p><button class="big" id="res0" type="button">Keep playing</button><button class="big alt quit" type="button">Leave the match</button><p id="pC"></p><p class="links"><a href="/how-to-play.html#last-toy-standing" target="_blank" rel="noopener">How to play</a></p></div></section>
+<section class="panel" id="pauseP"><div class="box mid"><h2>Menu</h2><p class="lead" id="pInfo"></p><button class="big" id="res0" type="button">Keep playing</button><button class="big alt quit" type="button">Leave the match</button><button class="pq" id="bQ" type="button">Picture <b></b></button><p id="pC"></p><p class="links"><a href="/how-to-play.html#last-toy-standing" target="_blank" rel="noopener">How to play</a></p></div></section>
 <section class="panel" id="over"><div class="box"><h2 id="oT"></h2><div id="res"></div><button class="big" id="again" type="button">Play again</button><p id="againW" class="lead">Waiting for the room owner to start again</p><div class="foot" style="justify-content:center"><button id="toRoom" type="button">Back to the room</button><button class="quit" type="button">Leave</button></div></div></section>
 <div id="ldw"><div id="ld"></div></div>
-<script src="/lib/three-0b28b82b4c.js"></script><script src="g-88c96a8271.js"></script>
+<script src="/lib/three-e54108f36d.js"></script><script src="g-049f304d0c.js"></script>
 </body>
 </html>
