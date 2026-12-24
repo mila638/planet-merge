@@ -1,7 +1,7 @@
 {
   "name": "My Play Game",
   "short_name": "My Play Game",
-  "description": "Free browser games: Moby Voby, Last Toy Standing, Roundabang, Meow Again, Planet Merge and Moonbow.",
+  "description": "Free browser games: Moby Voby, Witchwater, Last Toy Standing, Roundabang, Meow Again, Planet Merge and Moonbow.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
